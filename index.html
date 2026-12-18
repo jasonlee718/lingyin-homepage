@@ -3,48 +3,265 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jason Lee — lingyin-thcr.loc.cc</title>
+<title>Jason Lee — Study Hub · lingyin-thcr.loc.cc</title>
+<meta name="description" content="Lee's daily study notes: IT lessons, Charlie Munger mental models, and Warren Buffett principles — one a day, in plain English.">
 <style>
-  :root { color-scheme: light dark; }
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9f7; --surface: #ffffff;
+    --surface-muted: #f1efeb; --text: #1c1a17; --muted: #6b665e;
+    --border: #e3ded6; --accent: #9a5b13; --accent-soft: #f6ead9;
+    --it: #1d6f5f; --munger: #7a3b2e; --buffett: #2e4a7a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16140f; --surface: #201d17; --surface-muted: #2a261e;
+      --text: #ece7dd; --muted: #a39a8b; --border: #3a352b;
+      --accent: #e0a458; --accent-soft: #33291a;
+      --it: #4cc2ab; --munger: #e08a76; --buffett: #8fb0e0;
+    }
+  }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.6; padding: 3rem 1.25rem;
-    display: flex; flex-direction: column; align-items: center;
+    background: var(--bg); color: var(--text); line-height: 1.65;
   }
-  main { max-width: 640px; width: 100%; }
-  h1 { font-size: 2.2rem; margin-bottom: 0.25rem; }
-  .tagline { opacity: 0.75; margin-bottom: 2rem; }
+  header.hero {
+    max-width: 880px; margin: 0 auto; padding: 3.2rem 1.25rem 1.2rem;
+  }
+  header.hero h1 { font-size: 2.3rem; line-height: 1.15; letter-spacing: -0.01em; }
+  header.hero .tagline { color: var(--muted); margin-top: .5rem; font-size: 1.05rem; }
+  .stats { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: .65rem 1rem; font-size: .92rem;
+  }
+  .stat b { font-size: 1.15rem; }
+  .stat.it b { color: var(--it); } .stat.munger b { color: var(--munger); } .stat.buffett b { color: var(--buffett); }
+  nav.tabs {
+    position: sticky; top: 0; z-index: 10; background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.tabs .inner {
+    max-width: 880px; margin: 0 auto; padding: .6rem 1.25rem;
+    display: flex; gap: .5rem; align-items: center; flex-wrap: wrap;
+  }
+  nav.tabs a {
+    color: var(--text); text-decoration: none; font-size: .95rem; font-weight: 600;
+    padding: .35rem .8rem; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  nav.tabs a:hover { border-color: var(--accent); color: var(--accent); }
+  .search { flex: 1 1 180px; min-width: 150px; }
+  .search input {
+    width: 100%; padding: .5rem .9rem; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface);
+    color: var(--text); font-size: .95rem; outline: none;
+  }
+  .search input:focus { border-color: var(--accent); }
+  main { max-width: 880px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+  section { padding-top: 2.4rem; }
+  section > h2 { font-size: 1.7rem; line-height: 1.2; }
+  section > .sub { color: var(--muted); margin: .4rem 0 1.2rem; }
+  .group-title {
+    margin: 1.8rem 0 .8rem; font-size: 1.05rem; text-transform: uppercase;
+    letter-spacing: .06em; color: var(--muted);
+  }
   .card {
-    border: 1px solid rgba(128,128,128,0.35); border-radius: 12px;
-    padding: 1rem 1.25rem; margin-bottom: 1rem;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 1.1rem 1.25rem; margin-bottom: 1rem;
   }
-  .card h2 { font-size: 1.1rem; margin-bottom: 0.3rem; }
-  .card p { opacity: 0.85; font-size: 0.95rem; }
-  footer { margin-top: 2.5rem; font-size: 0.85rem; opacity: 0.6; text-align: center; }
+  .card .head { display: flex; gap: .7rem; align-items: baseline; flex-wrap: wrap; }
+  .badge {
+    flex: none; font-weight: 700; font-size: .85rem; color: #fff;
+    border-radius: 8px; padding: .12rem .55rem; transform: translateY(-1px);
+  }
+  .badge.it { background: var(--it); } .badge.munger { background: var(--munger); } .badge.buffett { background: var(--buffett); }
+  .card h3 { font-size: 1.18rem; line-height: 1.3; }
+  .card .meta { color: var(--muted); font-size: .85rem; margin: .25rem 0 .6rem; }
+  .card blockquote {
+    border-left: 3px solid var(--accent); background: var(--accent-soft);
+    padding: .6rem .9rem; border-radius: 0 10px 10px 0; margin: .6rem 0;
+    font-style: italic;
+  }
+  .card .label {
+    font-size: .78rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .07em; color: var(--accent); margin-top: .85rem;
+  }
+  .card p { margin-top: .2rem; }
+  .card .takeaway {
+    margin-top: .9rem; padding-top: .7rem; border-top: 1px dashed var(--border);
+    font-weight: 600;
+  }
+  .card.coming { opacity: .62; border-style: dashed; }
+  .checklist { counter-reset: step; list-style: none; }
+  .checklist li {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: .8rem 1rem .8rem 3.2rem; margin-bottom: .6rem;
+    position: relative;
+  }
+  .checklist li::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; left: .9rem; top: .75rem; width: 1.6rem; height: 1.6rem;
+    border-radius: 50%; background: var(--munger); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: .9rem;
+  }
+  .empty { color: var(--muted); padding: 1rem 0; display: none; }
+  footer {
+    max-width: 880px; margin: 0 auto; padding: 0 1.25rem 3rem;
+    color: var(--muted); font-size: .88rem; text-align: center;
+  }
+  @media (max-width: 560px) {
+    header.hero h1 { font-size: 1.8rem; }
+    .card { padding: .95rem 1rem; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1>Jason Lee</h1>
-  <p class="tagline">Learning IT, one lesson a day. Building small things with free tools.</p>
+<header class="hero">
+  <h1>Jason Lee — Study Hub</h1>
+  <p class="tagline">Learning in public, one lesson a day: IT concepts in the morning, great investors' thinking in the evening — all in plain English.</p>
+  <div class="stats" id="stats"></div>
+</header>
 
-  <div class="card">
-    <h2>📚 Daily IT Lessons</h2>
-    <p>One tech concept every morning — networking, Linux, Git, data structures, and more, each with a hands-on try-it.</p>
+<nav class="tabs">
+  <div class="inner">
+    <a href="#it">💻 IT Lessons</a>
+    <a href="#munger">🧠 Munger Models</a>
+    <a href="#buffett">🎩 Buffett Principles</a>
+    <div class="search"><input id="search" type="search" placeholder="Search all cards…" aria-label="Search all cards"></div>
   </div>
+</nav>
 
-  <div class="card">
-    <h2>🧠 Munger Mental Models</h2>
-    <p>One Charlie Munger mental model every evening — inversion, circle of competence, incentives, compounding.</p>
-  </div>
-
-  <div class="card">
-    <h2>🖥️ Free GPU Lab</h2>
-    <p>Experiments on free GPUs: local AI models, image generation, and seeing how far free machines can be pushed.</p>
-  </div>
-
-  <footer>lingyin-thcr.loc.cc · Hosted on GitHub Pages</footer>
+<main id="main">
+  <p class="empty" id="loading">Loading lessons…</p>
+  <p class="empty" id="noresults">No cards match your search.</p>
 </main>
+
+<footer id="footer"></footer>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtDate = d => {
+  if (!d) return "";
+  const dt = new Date(d + "T00:00:00");
+  return isNaN(dt) ? d : dt.toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric"});
+};
+const paras = s => String(s ?? "").split(/\n{2,}/).map(p => `<p>${esc(p.trim())}</p>`).join("");
+
+function field(label, text) {
+  if (!text) return "";
+  return `<div class="label">${esc(label)}</div>${paras(text)}`;
+}
+
+function itCard(l) {
+  const coming = l.status === "coming";
+  return `<article class="card${coming ? " coming" : ""}" data-search="${esc((l.title+" "+l.category+" "+l.concept+" "+l.analogy+" "+l.takeaway).toLowerCase())}">
+    <div class="head"><span class="badge it">Lesson ${l.number}</span><h3>${esc(l.title)}</h3></div>
+    <div class="meta">${esc(l.category)}${l.date ? " · " + fmtDate(l.date) : ""}${coming ? " · coming next" : ""}</div>
+    ${field("The idea", l.concept)}
+    ${field("An everyday picture", l.analogy)}
+    ${field("In Lee's world", l.tieIn)}
+    ${l.takeaway ? `<p class="takeaway">Takeaway: ${esc(l.takeaway)}</p>` : ""}
+  </article>`;
+}
+
+function thinkerCard(c, kind, badgeText) {
+  return `<article class="card" data-search="${esc((c.title+" "+(c.quote||"")+" "+(c.meaning||"")+" "+(c.analogy||"")+" "+(c.example||"")+" "+(c.practice||"")).toLowerCase())}">
+    <div class="head"><span class="badge ${kind}">${esc(badgeText)}</span><h3>${esc(c.title)}</h3></div>
+    ${c.date ? `<div class="meta">${fmtDate(c.date)}</div>` : ""}
+    ${c.quote ? `<blockquote>${esc(c.quote)}</blockquote>` : ""}
+    ${field("What it means", c.meaning)}
+    ${field("An everyday picture", c.analogy)}
+    ${field("In Lee's life", c.example)}
+    ${field("Today's practice", c.practice)}
+  </article>`;
+}
+
+function comingCard(c, kind, badgeText) {
+  return `<article class="card coming" data-search="${esc(c.title.toLowerCase())}">
+    <div class="head"><span class="badge ${kind}">${esc(badgeText)}</span><h3>${esc(c.title)}</h3></div>
+    <div class="meta">${c.date ? "Coming " + fmtDate(c.date) : "Coming soon"}</div>
+  </article>`;
+}
+
+async function load() {
+  const res = await fetch("data.json", {cache: "no-cache"});
+  const data = await res.json();
+  const it = data.it, mu = data.munger, bu = data.buffett;
+
+  document.getElementById("stats").innerHTML = `
+    <div class="stat it"><b>${it.delivered}</b> IT lessons</div>
+    <div class="stat munger"><b>${mu.models.length}</b> Munger models + ${mu.bonus.length} bonus</div>
+    <div class="stat buffett"><b>${bu.delivered} of ${bu.total}</b> Buffett principles</div>`;
+
+  // IT grouped by category, categories in first-appearance order
+  const cats = [];
+  for (const l of it.lessons) if (!cats.includes(l.category)) cats.push(l.category);
+  let itHtml = `<section id="it"><h2>💻 Daily IT Lessons</h2>
+    <p class="sub">One IT concept every morning at 8:38, explained with an everyday analogy. ${it.delivered} lessons delivered so far.</p>`;
+  for (const cat of cats) {
+    itHtml += `<h3 class="group-title">${esc(cat)}</h3>`;
+    itHtml += it.lessons.filter(l => l.category === cat).map(itCard).join("");
+  }
+  itHtml += `</section>`;
+
+  let muHtml = `<section id="munger"><h2>🧠 Charlie Munger — Mental Models</h2>
+    <p class="sub">${esc(mu.intro || "Thirty mental models, one a day, Nov 12 – Dec 10, 2026 — plus bonus lessons and a decision checklist.")}</p>`;
+  muHtml += mu.models.map(m => thinkerCard(m, "munger", "Model " + m.number)).join("");
+  if (mu.bonus.length) {
+    muHtml += `<h3 class="group-title">Bonus lessons</h3>`;
+    muHtml += mu.bonus.map(b => thinkerCard(b, "munger", "Bonus")).join("");
+  }
+  if (mu.checklist && mu.checklist.length) {
+    muHtml += `<h3 class="group-title">The 8-step decision checklist</h3><ol class="checklist">`;
+    muHtml += mu.checklist.map(s => `<li data-search="${esc(String(s).toLowerCase())}">${esc(s)}</li>`).join("");
+    muHtml += `</ol>`;
+  }
+  muHtml += `</section>`;
+
+  let buHtml = `<section id="buffett"><h2>🎩 Warren Buffett — Principles</h2>
+    <p class="sub">${esc(bu.intro || "")}</p>`;
+  if (bu.featuredQuote) buHtml += `<div class="card"><blockquote>${esc(bu.featuredQuote)}</blockquote></div>`;
+  buHtml += bu.principles.map(p => thinkerCard(p, "buffett", "Principle " + p.number)).join("");
+  if (bu.upcoming && bu.upcoming.length) {
+    buHtml += `<h3 class="group-title">The road ahead</h3>`;
+    buHtml += bu.upcoming.map(p => comingCard(p, "buffett", "Principle " + p.number)).join("");
+  }
+  if (bu.checklistNote) {
+    buHtml += `<h3 class="group-title">Review-Day checklist</h3><div class="card">${paras(bu.checklistNote)}</div>`;
+  }
+  buHtml += `</section>`;
+
+  document.getElementById("main").innerHTML =
+    `<p class="empty" id="noresults">No cards match your search.</p>` + itHtml + muHtml + buHtml;
+
+  document.getElementById("footer").textContent =
+    `Built from Lee's daily lessons · Updated ${fmtDate((data.generatedAt || "").slice(0, 10))} · lingyin-thcr.loc.cc`;
+
+  const input = document.getElementById("search");
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    let anyVisible = false;
+    document.querySelectorAll("[data-search]").forEach(el => {
+      const show = !q || el.dataset.search.includes(q);
+      el.style.display = show ? "" : "none";
+      if (show) anyVisible = true;
+    });
+    document.querySelectorAll("section").forEach(sec => {
+      const visible = [...sec.querySelectorAll("[data-search]")].some(el => el.style.display !== "none");
+      sec.style.display = visible ? "" : "none";
+    });
+    document.getElementById("noresults").style.display = anyVisible ? "none" : "block";
+  });
+}
+
+load().catch(err => {
+  document.getElementById("loading").textContent = "Could not load lessons. Please refresh.";
+  console.error(err);
+});
+</script>
 </body>
 </html>

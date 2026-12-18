@@ -1,0 +1,967 @@
+{
+ "generatedAt": "2026-12-18T11:54:07Z",
+ "it": {
+  "delivered": 45,
+  "lessons": [
+   {
+    "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
+    "category": "Networking",
+    "concept": "Every device on the internet has an IP address — a number that identifies it, so other computers know where to send data. When you visit a website, your computer first needs the website's IP address to find it.",
+    "date": "2026-11-04",
+    "number": 1,
+    "status": "delivered",
+    "takeaway": "An IP address is a device's home address on the internet — it tells data where to go.",
+    "tieIn": null,
+    "title": "What Is an IP Address?"
+   },
+   {
+    "analogy": "A phone book for the internet: you look up a person's name, and it gives you their number.",
+    "category": "Networking",
+    "concept": "DNS (the Domain Name System) changes a website's name, like google.com, into the IP address computers actually use. You type a name; DNS quietly finds the number behind it before anything loads.",
+    "date": "2026-11-05",
+    "number": 2,
+    "status": "delivered",
+    "takeaway": "People remember names, computers use numbers — DNS connects the two.",
+    "tieIn": null,
+    "title": "DNS: The Internet's Phone Book"
+   },
+   {
+    "analogy": "The \"S\" stands for secure: plain HTTP is an open conversation, HTTPS is the same conversation with the messages locked.",
+    "category": "Networking",
+    "concept": "HTTP is the set of rules a browser uses to ask a website for a page and get the page back. HTTPS follows the same rules, but the messages between your browser and the website are locked, so other people cannot easily read them.",
+    "date": "2026-11-06",
+    "number": 3,
+    "status": "delivered",
+    "takeaway": "HTTPS is HTTP with safety — the same request and reply, but locked so others can't read along.",
+    "tieIn": null,
+    "title": "HTTP & HTTPS: How Browsers Talk to Websites"
+   },
+   {
+    "analogy": "A phone call: \"Hello, can you hear me?\" — \"Yes, can you hear me?\" — \"Yes, let's talk.\"",
+    "category": "Networking",
+    "concept": "Before a browser and a server send real data, they greet each other three times: SYN (\"I want to connect\"), SYN + ACK (\"I got it — can you hear me?\"), and ACK (\"I confirm\"). Only then does the real talk begin.",
+    "date": "2026-11-07",
+    "number": 4,
+    "status": "delivered",
+    "takeaway": "Three hellos, not two: the third step lets both sides be sure \"I can hear you, and you can hear me.\"",
+    "tieIn": null,
+    "title": "The TCP Three-Way Handshake"
+   },
+   {
+    "analogy": "A restaurant: the chef is the CPU, cooking every order — and the manager (the OS) decides who gets served, keeps the kitchen stocked, and makes sure no two orders collide.",
+    "category": "Operating Systems",
+    "concept": "The operating system (Windows, Android, Linux, macOS) is the software that runs the whole computer: it starts your apps, shares the CPU and memory between them, and talks to the hardware so apps don't have to.",
+    "date": "2026-11-08",
+    "number": 5,
+    "status": "delivered",
+    "takeaway": "The OS is the invisible manager of your computer — every app works through it.",
+    "tieIn": null,
+    "title": "What Is an Operating System? The Invisible Manager"
+   },
+   {
+    "analogy": "A library: a table is a shelf, a row is a book on that shelf, and SQL is the language you use to ask the librarian a question.",
+    "category": "Databases",
+    "concept": "A database stores an app's data in organized tables so it can be found, added to, and changed quickly and safely — even by many people at once. SQL is the language you use to ask it questions.",
+    "date": "2026-11-09",
+    "number": 6,
+    "status": "delivered",
+    "takeaway": "A database is an organized library for data — and SQL is how you ask it questions.",
+    "tieIn": "The hands-on try that came with this lesson: a tiny SQLite library in Colab, where you asked the librarian three questions yourself.",
+    "title": "Databases: The Library Behind Every App"
+   },
+   {
+    "analogy": "A recipe — and tidying a bookshelf: looking for one book page by page works, but a shelf kept in order lets you jump straight to the right spot.",
+    "category": "Algorithms",
+    "concept": "An algorithm is a clear, step-by-step method for solving a problem — searching a list, sorting names, finding a route. The same problem can have a slow recipe and a fast one, and choosing well matters more as the data grows.",
+    "date": "2026-11-10",
+    "number": 7,
+    "status": "delivered",
+    "takeaway": "An algorithm is a recipe a computer follows — the steps you choose decide whether it finishes in a blink or an age.",
+    "tieIn": null,
+    "title": "Algorithms: Recipes for Computers"
+   },
+   {
+    "analogy": "A child learning what a cat is: nobody hands the child a written rule — the child sees many cats, guesses, gets corrected, and slowly learns the pattern.",
+    "category": "AI",
+    "concept": "Machine learning flips programming around: instead of writing exact rules, you show the model many examples with the right answers. It guesses, gets corrected, and adjusts its internal dials (weights) a little each time, until its guesses get good — even on things it has never seen.",
+    "date": "2026-11-11",
+    "number": 8,
+    "status": "delivered",
+    "takeaway": "Machine learning is guess, get corrected, adjust the dials — repeated millions of times until the pattern sticks.",
+    "tieIn": "Your Qwen models learned this same way, at huge scale: Qwen-Image from millions of image-and-text pairs, Qwen3-Coder from huge amounts of code.",
+    "title": "AI & Machine Learning: Learning from Examples"
+   },
+   {
+    "analogy": "Passwords are house keys, two-factor is a second lock on the same door, and phishing is a fake deliveryman who talks you into opening it.",
+    "category": "Security",
+    "concept": "Most break-ins aren't high-tech magic — they walk through doors left easy to open. A password is a key: reusing one key everywhere means one theft opens everything. Two-factor authentication adds a second lock, phishing is a fake deliveryman tricking you into opening the door yourself, and software updates fix broken locks before thieves find them.",
+    "date": "2026-11-12",
+    "number": 9,
+    "status": "delivered",
+    "takeaway": "A strong, unique password plus a second lock keeps the bad guys outside — most break-ins happen because the door was left easy to open.",
+    "tieIn": "Your first hands-on Colab run came with this lesson: you hashed \"sunshine123\" yourself and watched its SHA-256 fingerprint match exactly.",
+    "title": "Cybersecurity: Keys, Locks, and Fake Deliverymen"
+   },
+   {
+    "analogy": "Talking instead of pointing: pwd = \"where am I?\", ls = \"what is here?\", cd = \"go there\" — every command is a short, exact sentence.",
+    "category": "Operating Systems",
+    "concept": "Instead of clicking icons, the command line lets you talk to the computer in short typed commands: pwd asks where you are, ls shows what's here, cd moves you, mkdir makes a folder. The same words work on Colab, on Kaggle, and on a real Linux server.",
+    "date": "2026-11-13",
+    "number": 10,
+    "status": "delivered",
+    "takeaway": "The command line is just talking to the computer — learn the words once, and they work everywhere.",
+    "tieIn": null,
+    "title": "Linux & the Command Line: Talk to Your Computer with Words"
+   },
+   {
+    "analogy": "Renting a car only for the trips you actually take, instead of buying one that sits parked — and being able to rent ten at once when you're in a hurry.",
+    "category": "Cloud",
+    "concept": "Cloud computing means renting computers by the hour instead of buying your own. Renting wins when you use a little (2 hours a day cost $6 a month in the lesson's math, against $1,000 to buy) — and the cloud's real trick is scale: rent ten computers at once and a 200-minute job finishes in 20.",
+    "date": "2026-11-14",
+    "number": 11,
+    "status": "delivered",
+    "takeaway": "The cloud is renting by the hour: pay for what you use, scale up when you need speed, stop paying when you stop.",
+    "tieIn": "You already live this lesson: Kaggle's free GPU and Colab are other people's computers, rented for $0.",
+    "title": "Cloud Computing: Renting Someone Else's Computer"
+   },
+   {
+    "analogy": "A waiter in a restaurant: you never enter the kitchen — you order from the menu, the waiter carries the request in and brings the answer back.",
+    "category": "Web",
+    "concept": "An API is the agreed way for one program to ask another for something and get a structured answer back — usually JSON. You send a request (often with an API key proving who you are), and the other side replies with exactly the data you asked for, like GitHub's API answering \"The Octocat, San Francisco, 8 public repos.\"",
+    "date": "2026-11-15",
+    "number": 12,
+    "status": "delivered",
+    "takeaway": "An API is a waiter between apps: a clear request goes in, a structured answer comes back.",
+    "tieIn": "Your OpenRouter \"Ren\" key is an API key — every model call you make is a request with a key, and JSON back, exactly like this lesson.",
+    "title": "APIs: How Apps Talk to Each Other"
+   },
+   {
+    "analogy": "Save points in a video game: a commit is a save point, a branch is a parallel save file, and a merge is combining two saves into one.",
+    "category": "Developer Tools",
+    "concept": "Git records snapshots of your work, called commits, so you can see what changed, when, and why — and go back to any earlier state. A branch is a parallel line of work you can experiment on safely; merging brings it back into the main line.",
+    "date": "2026-11-16",
+    "number": 13,
+    "status": "delivered",
+    "takeaway": "Git gives your work save points — experiment freely, because you can always return to the last good save.",
+    "tieIn": "Your homepage lives in a Git repo (jasonlee718/lingyin-homepage) — Git is already quietly keeping its save points for you.",
+    "title": "Git & Version Control: Save Points for Your Code"
+   },
+   {
+    "analogy": "Storage boxes: a bookshelf, a labelled drawer, a pile of plates, a waiting line — each is perfect for one job and clumsy for the others.",
+    "category": "Algorithms",
+    "concept": "Programs store data in different shapes, and the shape decides what is fast: a list keeps order, a dictionary finds a value by its key instantly, a stack only lets you touch the top, a queue serves whoever came first. Pick the wrong shape and simple jobs get slow.",
+    "date": "2026-11-17",
+    "number": 14,
+    "status": "delivered",
+    "takeaway": "Data structures are boxes for data — the right box makes the program fast, the wrong one makes it crawl.",
+    "tieIn": null,
+    "title": "Data Structures: The Right Box for Every Job"
+   },
+   {
+    "analogy": "A great library and archive: the file system is the catalogue that remembers which shelf and box every document sits in, even years later.",
+    "category": "Operating Systems",
+    "concept": "A file is data plus a name, stored on disk under a system that tracks where every piece lives. \"Saving\" means writing your work out of fast, forgetful memory onto the disk, where it survives the app closing — and every file takes real space, which is why disks fill up.",
+    "date": "2026-11-18",
+    "number": 15,
+    "status": "delivered",
+    "takeaway": "Saving means moving your work from memory to the archive — still there tomorrow, but it takes real room.",
+    "tieIn": "This is your Kaggle life: only 20 GB persists between sessions, your InstaBox disk is 20 GiB, and your homepage is one saved file — index.html.",
+    "title": "Files & File Systems: What \"Saving\" Really Does"
+   },
+   {
+    "analogy": "A chef at work: the CPU is the chef, RAM is the desk (only so much fits on it), storage is the warehouse down the road, and cache is the chef's pocket — the fastest place of all.",
+    "category": "Operating Systems",
+    "concept": "The CPU does the actual thinking, one instruction at a time, incredibly fast. It works from RAM (fast, but forgotten when power dies), which is fed by storage (huge, but slow), with a tiny cache in between holding whatever is needed next. A GPU is different: thousands of small workers doing the same simple job in parallel.",
+    "date": "2026-11-19",
+    "number": 16,
+    "status": "delivered",
+    "takeaway": "Speed is about distance: pocket, desk, warehouse — the closer the data sits to the chef, the faster dinner comes out.",
+    "tieIn": "That's why your Kaggle T4 matters: its 15 GB of GPU memory is thousands of small workers — perfect for image generation's parallel math.",
+    "title": "CPU, Memory & Cache: Your Computer's Brain"
+   },
+   {
+    "analogy": "A rented room in a house: the container shares the house's plumbing and kitchen (the host OS), unlike a virtual machine, which is a whole second house of its own.",
+    "category": "Cloud",
+    "concept": "A container packs an app together with everything it needs to run — its libraries, settings, and files — into one box that behaves identically on any machine. No more \"it worked on my computer.\" Containers share the host's operating system, so they start in seconds and stay light.",
+    "date": "2026-11-20",
+    "number": 17,
+    "status": "delivered",
+    "takeaway": "A container is your app in a sealed box — same box, same behaviour, on any machine.",
+    "tieIn": null,
+    "title": "Containers (Docker): Your App in a Box"
+   },
+   {
+    "analogy": "A sculptor working in fog: the statue is in there from the start — each step clears a little more fog until the shape stands clear.",
+    "category": "AI",
+    "concept": "Diffusion models — the kind behind your image generations — start from pure noise and remove it step by step, guided by your prompt, until a picture emerges. More steps means more refinement; the CFG number is how strictly the model obeys your words; the seed is the starting noise, so the same seed and settings give the same picture.",
+    "date": "2026-11-21",
+    "number": 18,
+    "status": "delivered",
+    "takeaway": "A diffusion model doesn't draw a picture — it clears fog, step by step, until the picture you described appears.",
+    "tieIn": "Your own runs: Qwen-Image portraits and Wan 2.2 video on your Kaggle T4 — 30 steps, CFG 5, seed 42.",
+    "title": "How Diffusion Models Work: Pictures out of Fog"
+   },
+   {
+    "analogy": "A flip-book where most pages just say \"same as before, except this corner moved\" — a keyframe is the page drawn in full.",
+    "category": "Media",
+    "concept": "Raw video is enormous, so a codec compresses it: full pictures (keyframes) are stored only now and then, and the frames between them store just what changed. The fine print matters — pixel format (yuv420p vs yuv444p) and frames per second decide whether a file plays at all, and on which devices.",
+    "date": "2026-11-22",
+    "number": 19,
+    "status": "delivered",
+    "takeaway": "Encoding squeezes video by remembering only what changes — and the fine print decides whether it plays.",
+    "tieIn": "Learned the hard way the night before this lesson: your KTV clip played black because it was encoded yuv444p; re-encoding to yuv420p fixed it.",
+    "title": "How Video Encoding Works"
+   },
+   {
+    "analogy": "An apartment building: the hypervisor is the landlord, and each VM is a separate flat with its own kitchen — its own OS — behind its own locked door.",
+    "category": "Cloud",
+    "concept": "A virtual machine is a complete computer simulated inside another computer, with its own full operating system. A program called the hypervisor divides the real machine's CPU, memory, and disk between the VMs and keeps each one strictly separate from the others.",
+    "date": "2026-11-23",
+    "number": 20,
+    "status": "delivered",
+    "takeaway": "A VM is a whole second house inside one computer: heavier and slower to start than a container, but completely its own.",
+    "tieIn": "Your Kaggle notebook, Simular Box, and InstaBox all run inside virtual machines — this lesson is the floor your cloud PCs stand on.",
+    "title": "Virtual Machines: One Computer, Many Computers"
+   },
+   {
+    "analogy": "A hotel concierge — or a P.O. box: the world reaches the front desk, never your room; the desk passes everything to you.",
+    "category": "Networking",
+    "concept": "A tunnel lets a service on a private machine be reached from the internet without opening the machine itself. The machine reaches out to a tunnel provider and keeps that connection open; visitors talk to the provider's public address, and their requests travel back down the tunnel. No port forwarding, no public IP needed.",
+    "date": "2026-11-24",
+    "number": 21,
+    "status": "delivered",
+    "takeaway": "A tunnel is a P.O. box for a private machine: reachable from anywhere, without ever exposing the machine itself.",
+    "tieIn": "This is the cloudflared piece of your \"start it\" plan: tunnel into the Kaggle notebook so Cursor can reach the llama.cpp model through a Base URL.",
+    "title": "How Tunnels Work"
+   },
+   {
+    "analogy": "A process is one restaurant kitchen with its own pantry; its threads are the cooks inside, sharing the same counters — quick together, but they must call out before grabbing the same pan.",
+    "category": "Operating Systems",
+    "concept": "When you start a program, the OS runs it as a process — a working unit with its own private memory. Inside a process, threads are parallel workers that share that memory: one thread can download while another keeps the screen responsive. Sharing makes threads fast and cooperative — and able to trip over each other if two change the same thing at once.",
+    "date": "2026-11-25",
+    "number": 22,
+    "status": "delivered",
+    "takeaway": "A process is a program at work with its own memory; threads are its parallel workers, sharing everything inside it.",
+    "tieIn": null,
+    "title": "Processes & Threads: Who Does the Work"
+   },
+   {
+    "analogy": "The VPN is a sealed, unmarked van driving your letters to another city before posting them; the firewall is the guard at the border checking every vehicle against the rules.",
+    "category": "Networking",
+    "concept": "A VPN wraps your traffic in an encrypted tunnel to a server somewhere else, so your traffic enters the internet from that other city — private in content, though the tunnel's shape can still be recognised. A firewall is the border guard on your own network: it checks traffic against rules and lets through only what is allowed.",
+    "date": "2026-11-26",
+    "number": 23,
+    "status": "delivered",
+    "takeaway": "A VPN hides what you send and where it seems to come from; a firewall decides what may pass at all.",
+    "tieIn": "Your NordVPN week: obfuscated servers disguise the tunnel's shape as ordinary web traffic, and OpenVPN over TCP is the setting that gets through — this lesson explained why.",
+    "title": "How VPNs & Firewalls Work"
+   },
+   {
+    "analogy": "Certificates are ID cards: the browser is the border officer, and it only trusts IDs issued by authorities it knows.",
+    "category": "Security",
+    "concept": "The padlock is a short ceremony, the TLS handshake: the site presents a certificate — an ID card issued by a trusted authority — proving it is who it claims to be. Browser and site use a public/private key pair to agree on a secret session key, then encrypt everything with that fast symmetric key. A bad certificate is a fake ID, and that's when the browser warns you.",
+    "date": "2026-11-27",
+    "number": 24,
+    "status": "delivered",
+    "takeaway": "HTTPS is an ID check plus a secret handshake: prove who you are, agree on a key in public, then talk in code.",
+    "tieIn": "At delivery time your homepage's certificate still hadn't been issued by GitHub — it finally arrived on Dec 5, and the padlock works now.",
+    "title": "How HTTPS Really Works: The Padlock, Up Close"
+   },
+   {
+    "analogy": "Reading through a window that slides along the text: the model sees only what fits in the window, and writes by forever guessing the next chunk.",
+    "category": "AI",
+    "concept": "A language model doesn't read words — it reads tokens, chunks of text a few characters long, and predicts the next token, again and again. Everything it can consider at once is its context window: a bigger window means a longer memory for the conversation, and tokens per second (tok/s) is simply how fast the predictions come.",
+    "date": "2026-11-28",
+    "number": 25,
+    "status": "delivered",
+    "takeaway": "A language model is a next-token predictor with a window for memory — tokens are its letters, context is its attention span.",
+    "tieIn": "The numbers from your own setup: Qwen3-Coder's tok/s on your dual T4s, and its 32K context window — this lesson is what those figures mean.",
+    "title": "How Language Models Work: Tokens & Context"
+   },
+   {
+    "analogy": "Keeping the book you're re-reading on your desk instead of walking to the library every time — fast, until the library issues a new edition.",
+    "category": "Distributed Systems",
+    "concept": "A cache keeps a copy of something expensive — a web page, an image, a computed result — close at hand, so the next request skips the expensive trip. The hard part is knowing when the copy is stale: caches trade a little freshness for a lot of speed.",
+    "date": "2026-11-29",
+    "number": 26,
+    "status": "delivered",
+    "takeaway": "Caching is keeping a copy nearby: the second time is faster because nobody had to go and fetch it again.",
+    "tieIn": "Your own numbers from the lesson: a Qwen image take took ~195 seconds the first time and ~24 seconds on the cached repeat.",
+    "title": "How Caching Works: Why the Second Time Is So Much Faster"
+   },
+   {
+    "analogy": "A fingerprint at the door: the site keeps the print, not your hand — and salt means your print is taken with a different coloured ink on every site.",
+    "category": "Security",
+    "concept": "A safe site never stores your password — it stores a hash, a one-way scrambled fingerprint of it. One-way means the fingerprint can't be turned back into the password, but the same password always makes the same fingerprint, so login still works. Salt adds a random extra ingredient per user before hashing, so two people with the same password get different fingerprints and pre-computed rainbow tables become useless.",
+    "date": "2026-11-30",
+    "number": 27,
+    "status": "delivered",
+    "takeaway": "A safe site stores only a scrambled fingerprint of your password, never the password itself — and salt makes every fingerprint unique.",
+    "tieIn": null,
+    "title": "How Passwords Are Stored: Hashing & Salting"
+   },
+   {
+    "analogy": "Ordering furniture by phone: first you find the shop's number (DNS), then the flat-pack arrives (HTML), with the style guide (CSS) and the assembly instructions that move (JavaScript).",
+    "category": "Web",
+    "concept": "One click sets off a chain: DNS finds the site's address, the browser requests the page over HTTP(S), and the answer arrives as HTML (the structure), CSS (the styling), and JavaScript (the behaviour). The browser parses it all, lays it out, and paints the pixels — using the cache wherever it can to skip work it did last time.",
+    "date": "2026-12-01",
+    "number": 28,
+    "status": "delivered",
+    "takeaway": "A page load is a relay race — address, request, structure, style, behaviour — run in about a second.",
+    "tieIn": null,
+    "title": "How a Web Page Loads: From Click to Pixels"
+   },
+   {
+    "analogy": "A book printed in one warehouse versus stocked in a bookshop on every street: readers walk to the nearest shop, not across the country.",
+    "category": "Web",
+    "concept": "A content delivery network keeps copies of a site's files on servers spread around the world, so visitors download from a nearby copy instead of one far-away origin. Distance is the delay: the closer the copy, the faster the page — and the origin server does far less work.",
+    "date": "2026-12-02",
+    "number": 29,
+    "status": "delivered",
+    "takeaway": "A CDN wins by moving copies close to readers — most of the wait was the journey, not the file.",
+    "tieIn": "Your homepage rides on this: GitHub Pages serves lingyin-thcr.loc.cc through a network of copies, not one lone server.",
+    "title": "What Is a CDN? How the Internet Delivers Content Fast"
+   },
+   {
+    "analogy": "A library that has already read every book and written the index cards: your question is answered from the cards, not by re-reading the shelves.",
+    "category": "Web",
+    "concept": "Search engines do the hard work before you ask. Crawlers (spiders) constantly walk the web following links, and everything they find goes into an inverted index — for every word, the list of pages containing it. When you search, the engine looks up your words in the index and ranks the matches by relevance, links from other pages (each link a vote), freshness, and your location and language.",
+    "date": "2026-12-03",
+    "number": 30,
+    "status": "delivered",
+    "takeaway": "Search feels instant because the searching happened in advance — you query an index, not the web.",
+    "tieIn": null,
+    "title": "How Search Engines Find Anything in a Second"
+   },
+   {
+    "analogy": "The index at the back of a book: instead of reading 300 pages to find \"photosynthesis,\" you look up the word and jump to the page.",
+    "category": "Databases",
+    "concept": "Without an index, finding one row means a full table scan — reading every row until it turns up. An index is a separate, sorted structure (usually a B-tree) that points straight to the rows matching a value, turning a long scan into a few hops. The trade: every insert or update must also update the index, so reads get faster and writes a little slower.",
+    "date": "2026-12-04",
+    "number": 31,
+    "status": "delivered",
+    "takeaway": "An index trades a little write speed for a lot of read speed — it's the book index inside your database.",
+    "tieIn": "This is the machinery under your PerkRadar deals: fast searches across 1,371 deals are index lookups, not full scans.",
+    "title": "What Is a Database Index? The Book Index Inside Your Database"
+   },
+   {
+    "analogy": "The buzzer at a busy bubble tea shop: you order, take the buzzer, and sit down — nobody stands at the counter waiting, and the buzz calls you when your drink is ready.",
+    "category": "Distributed Systems",
+    "concept": "When one part of an app needs slow work done — sending an email, processing a photo — it can drop a message into a queue and move on instantly. Separate workers pick messages up one by one and do the work in the background. When traffic explodes, the queue calmly lines the work up instead of the system crashing. RabbitMQ, Kafka, and Amazon SQS are the popular tools.",
+    "date": "2026-12-05",
+    "number": 32,
+    "status": "delivered",
+    "takeaway": "A message queue is a buzzer for apps — hand off the slow work, keep moving, get called when it's done.",
+    "tieIn": null,
+    "title": "Message Queues: How Apps Talk Without Waiting"
+   },
+   {
+    "analogy": "A library that outgrows one room: sharding opens many rooms, each holding a section of the books; replication keeps a spare copy of every book in another building.",
+    "category": "Databases",
+    "concept": "When one database machine can't hold everything or serve everyone, the data is sharded — split into pieces, each living on a different machine — and replicated, keeping copies of each piece on several machines. If one machine crashes, a copy takes over; readers can use the nearest copy. The cost: questions that span all the pieces get harder, and copies can lag a moment behind the original.",
+    "date": "2026-12-06",
+    "number": 33,
+    "status": "delivered",
+    "takeaway": "Sharding splits a database across many machines so it can grow; replication keeps copies so it survives crashes and stays fast.",
+    "tieIn": "The lesson scaled it to your world first: PerkRadar's 1,371 deals are tiny — Instagram's billions of photos are why this exists.",
+    "title": "Sharding & Replication: How Databases Grow Big"
+   },
+   {
+    "analogy": "A light switch: one switch says only on or off, but a wall of billions of switches can spell out anything — words, pictures, whole films.",
+    "category": "Foundations",
+    "concept": "Everything a computer stores — text, photos, music, movies — is ultimately 0s and 1s. A bit holds one of two states; eight bits make a byte, with 256 possible combinations — enough to give every letter a code (\"A\" is 01000001). Photos are millions of pixels, each colour a number; sound is thousands of number snapshots per second. KB, MB, and GB are just bigger piles of the same bits.",
+    "date": "2026-12-07",
+    "number": 34,
+    "status": "delivered",
+    "takeaway": "Computers understand only 0s and 1s — but billions of tiny switches can store and replay everything.",
+    "tieIn": null,
+    "title": "Binary & Bits: How Computers Speak in 0s and 1s"
+   },
+   {
+    "analogy": "A letter scrambled with a secret code — anyone who steals it sees only nonsense, and only the friend who knows the code can read it. And a mailbox anyone can drop a letter into, but only the owner can open — that's public-key encryption.",
+    "category": "Security",
+    "concept": "Encryption turns readable data into scrambled data that only the right person can unlock. The \"code\" is called a key — a long secret number that scrambles and unscrambles. In symmetric encryption, you and your friend share the same key: you lock the message with it, they unlock it with the same one — fast, and how phones scramble files on storage. But sharing the key with a stranger on the internet is the hard problem. Public-key encryption solves it: every website gets a pair of keys, a public key anyone can see and a private key only the website holds. You lock a message with the public key, and only the private key can unlock it. A digital signature adds proof: a site signs a message with its private key, and anyone can check that signature with the public key — like recognising a friend's handwriting.",
+    "date": "2026-12-08",
+    "number": 35,
+    "status": "delivered",
+    "takeaway": "Encryption scrambles messages with keys so only the intended reader can unscramble them — and public-key encryption lets two strangers on the internet agree on a secret without ever meeting.",
+    "tieIn": "Your homepage's HTTPS runs on exactly this: your browser uses GitHub's public key to agree on a secret key with its servers, and the certificate GitHub finally issued for lingyin-thcr.loc.cc is a signed proof that the site is really yours.",
+    "title": "How Encryption Works: The Secret Code of the Internet"
+   },
+   {
+    "analogy": "Think of a busy supermarket with ten checkout lines and one friendly staff member at the entrance. Instead of letting everyone crowd into line 1, she looks at all the lines and sends each shopper to the shortest one. A load balancer does exactly that — but for website visitors and servers.",
+    "category": "Distributed Systems",
+    "concept": "When a website gets popular, one server alone cannot handle all the visitors — it would slow down or crash. So big websites run many copies of the same server. A load balancer sits in front of them and spreads incoming requests across all the servers, so no single server is overwhelmed. It picks a server in smart ways: taking turns (round robin), or sending each new visitor to the least busy server. It also runs health checks — it keeps pinging each server, and if one stops answering (it crashed or is being updated), the load balancer quietly stops sending people there. The visitor never notices anything went wrong. This is why huge sites like Netflix and Amazon stay fast even when millions of people show up at once, and why they can grow simply by adding more servers behind the load balancer.",
+    "date": "2026-12-09",
+    "number": 36,
+    "status": "delivered",
+    "takeaway": "A load balancer is a smart traffic cop that spreads visitors across many servers, so no single server gets overwhelmed and the site stays fast and alive even if one server goes down.",
+    "tieIn": "Builds on Lesson 29 (CDN) and Lesson 33 (Sharding & Replication): CDNs spread content around the world, sharding spreads data, and load balancers spread the work.",
+    "title": "How Load Balancers Work: The Traffic Cop of the Internet"
+   },
+   {
+    "analogy": "An orchestra conductor doesn't play any instrument — but every musician follows their lead, and the result is one piece of music. Kubernetes does the same: it watches the whole cluster of machines like a score, makes sure every container is in its seat, and keeps the performance going even if a violinist trips. The pieces even have names: a Pod is the smallest unit (one or more containers playing together), a Node is a machine in the orchestra, and a Service is the front door that gives the audience a single, stable address no matter which musicians are playing tonight.",
+    "category": "Cloud",
+    "concept": "Kubernetes, often written K8s, is a system that runs your containers for you. You tell it what you want — \"I want three copies of my web server running, always\" — and it makes it happen. If one container crashes, Kubernetes starts a fresh copy on its own. If traffic suddenly doubles, it adds more copies. If a whole machine in the cluster goes down, it moves that machine's containers somewhere safe. You describe the goal; Kubernetes handles the messy work of keeping reality matching it.",
+    "date": "2026-12-10",
+    "number": 37,
+    "status": "delivered",
+    "takeaway": "Kubernetes is the conductor that keeps a fleet of containers running, healthy, and in the right numbers — so you describe what you want, and it makes it stay true.",
+    "tieIn": "Builds on Lesson 17 (Containers) and Lesson 36 (Load Balancers). Right now PerkRadar runs as a single container on a small Cloady box — one shop, one checkout line. If it ever needed to serve thousands of deal-hunters at once, Kubernetes would be the tool that spins up extra copies, balances the load, and restarts anything that falls over — all without watching it at 3 a.m.",
+    "title": "What Is Kubernetes? The Conductor of a Thousand Containers"
+   },
+   {
+    "analogy": "Imagine a village where every family keeps a copy of the same notebook. When someone buys a goat, the whole village writes it down. To cheat later, you would have to sneak into every house and rewrite every copy the same way — and the pages are numbered with fingerprints, so a changed page gives itself away.",
+    "category": "Distributed Systems",
+    "concept": "A blockchain is a record book shared by many computers at once. New records — for example, 'Anna sent Ben 2 coins' — are grouped into a block. Each block also contains a hash, a short fingerprint made from the block before it (remember hashing from Lesson 27). That fingerprint links the blocks into a chain: change even one letter in an old block, and its fingerprint changes, so it no longer matches the next block. Everyone can see that something was tampered with.",
+    "date": "2026-12-11",
+    "number": 38,
+    "status": "delivered",
+    "takeaway": "A blockchain is a shared record book where each page is sealed with the previous page's fingerprint — so history is very hard to secretly rewrite.",
+    "tieIn": "Builds on Lesson 27 (Hashing & Salting) and Lesson 35 (Encryption): the hash is the seal on each page, and digital signatures prove who wrote each record. Note the honest limit: a blockchain makes records hard to change, but it cannot check whether a record was true in the first place — and keeping thousands of copies in agreement is slow and expensive, which is why most apps still use a normal database.",
+    "title": "How Blockchain Works: A Notebook Nobody Can Secretly Rewrite"
+   },
+   {
+    "analogy": "Think of painting a huge wall. A CPU is like one master painter: very skilled, fast at difficult decisions, but he can only paint one spot at a time. A GPU is like a thousand ordinary painters standing side by side, each painting one small square. For one tricky portrait, the master wins. For painting the whole wall one colour, the thousand painters finish far sooner.",
+    "category": "Foundations",
+    "concept": "A GPU (graphics processing unit) was first made to draw pictures on a screen. A picture is made of millions of pixels — tiny dots of colour — and each dot needs almost the same simple maths. So instead of a few very smart workers, a GPU has thousands of small, simple workers called cores, all doing the same kind of calculation at the same time. This is called parallel work: many jobs happening together, not one after another.",
+    "date": "2026-12-12",
+    "number": 39,
+    "status": "delivered",
+    "takeaway": "A CPU is a few smart workers for hard, step-by-step thinking; a GPU is thousands of simple workers for doing the same small job everywhere at once — which is why GPUs power games, images, and AI.",
+    "tieIn": "This is exactly your Kaggle setup: the T4 GPUs you use for Qwen-Image and Wan video are thousands of small workers doing image maths in parallel. It also explains Lesson 18 (diffusion models) and Lesson 25 (language models) — both are mostly huge piles of simple, repeated maths, so they love GPUs. And VRAM, the GPU's own memory (15 GB on your T4), is the painters' shared table: if the model does not fit on the table, it cannot run, no matter how many painters you have.",
+    "title": "How GPUs Work: Thousands of Small Workers"
+   },
+   {
+    "analogy": "Think of it like a taxi. Owning a car means paying for it every day, even when it sits in the garage, and fixing it when it breaks. A taxi is different: you pay only for the ride, and someone else worries about the car. Serverless is the taxi.",
+    "category": "Cloud",
+    "concept": "The name \"serverless\" is a little trick: there are still servers — computers that run your code — but you don't own, rent, or take care of them; the cloud company does. Your code runs only when someone needs it, for example when a user uploads a photo or clicks a button; that short piece of code is called a function. When nobody needs it, it sleeps and you pay nothing. If 10 people visit your app, the cloud runs a few copies of your function; if 10,000 come at once, it quickly makes many more copies — this growing or shrinking to match the number of users is called scaling. Two small downsides: the first request after sleeping can be slow because the function needs to \"wake up\" (a cold start), and you give up some control, following the cloud company's rules and time limits. For a big app busy all day, a normal server can also be cheaper.",
+    "date": "2026-12-13",
+    "number": 40,
+    "status": "delivered",
+    "takeaway": "Serverless means you write small functions and pay only when they run, while the cloud company handles all the servers for you.",
+    "tieIn": null,
+    "title": "What Is Serverless Computing? The Server That Isn't Yours"
+   },
+   {
+    "analogy": "A good waiter in a restaurant who remembers after a few visits: \"Lee likes spicy food, never orders fish, and always drinks tea\" — and suggests dishes before you even open the menu. Collaborative filtering is like asking a friend with the same taste, \"What should I watch tonight?\"; a filter bubble is like living in a room where every window shows the same view.",
+    "category": "AI",
+    "concept": "A recommendation algorithm is a program that guesses what you will like next. Every click, like, search, and second you spend watching a video is a clue — watching to the end says \"I love this\" much louder than a quick click. The app does not only study you: it finds people with taste similar to yours, and if they loved something new, it shows it to you too. This is collaborative filtering: \"people like you liked this.\" The trap is the filter bubble: if the app only shows you things you already like, your world becomes smaller and you stop seeing new ideas — so smart apps mix in a little surprise on purpose.",
+    "date": "2026-12-14",
+    "number": 41,
+    "status": "delivered",
+    "takeaway": "A recommendation algorithm is a waiter with a perfect memory — it watches what you choose, finds people like you, and guesses your next favorite thing.",
+    "tieIn": null,
+    "title": "How Recommendation Algorithms Work — The App That Reads Your Mind"
+   },
+   {
+    "analogy": "Translating a book: a human translator doesn't swap word for word — they read the whole sentence, understand the meaning, then rewrite it naturally in the other language. An interpreter is instead a live interpreter at a conference, translating line by line while you read.",
+    "category": "Developer Tools",
+    "concept": "Computers don't understand any programming language you write in. A CPU only understands its own simple instruction set — tiny commands like \"add these two numbers\" or \"copy this value over there,\" written as numbers. A compiler translates human-readable code into that machine language in stages: it reads the code and checks the grammar, builds an internal picture of what the program means, then writes out machine instructions with exactly that meaning. It also optimizes — replacing \"2 + 3\" with \"5\", throwing away code that can never run — so the same program can run several times faster. Its cousin, an interpreter, translates line by line while the program runs, like Python: starts instantly, but often runs slower than compiled languages like C or Rust.",
+    "date": "2026-12-15",
+    "number": 42,
+    "status": "delivered",
+    "takeaway": "A compiler is a translator-editor that turns human-readable code into the CPU's number language before the program runs — checking grammar, preserving meaning, and quietly making it faster along the way.",
+    "tieIn": "You've felt compilers at work yourself: when we built llama.cpp from source on Kaggle, that long \"building\" step was the compiler translating millions of lines of C++ into instructions your T4 machine could run — and the link error that stopped it was the translator finding a chapter it couldn't resolve.",
+    "title": "How Compilers Work: The Translator Between You and the Machine"
+   },
+   {
+    "analogy": "Walkie-talkies sending data instead of voices — and a polite conversation in a crowded room, where phones, tablets and TVs share the same air and take turns.",
+    "category": "Networking",
+    "concept": "Wi-Fi is radio: your devices and router talk with invisible radio waves, sending data instead of voices. Devices share the same air and take turns; if a packet arrives broken, the device asks to repeat it, which is why Wi-Fi slows when many people use it. The bands differ too — 2.4 GHz goes farther and through walls but is slower, 5 GHz is faster but struggles through walls, and 6 GHz is fastest and less crowded. Because radio goes everywhere, Wi-Fi encrypts data with your password, so only devices with the key can unscramble it.",
+    "date": "2026-12-16",
+    "number": 43,
+    "status": "delivered",
+    "takeaway": "Wi-Fi is radio waves carrying scrambled data between your devices and router, with everyone politely taking turns.",
+    "tieIn": null,
+    "title": "How Wi-Fi Works — Talking Through the Air"
+   },
+   {
+    "analogy": "Text wearing a costume / a tiny maze; the three corner squares are the code's eyes, and error correction is like writing a phone number twice in case one copy gets smudged — which is why a logo can sit in the middle, spending some of that backup budget on decoration.",
+    "category": "Foundations",
+    "concept": "A QR code is text written in black-and-white blocks as bits — black for 1, white for 0 (Lesson 34). A link, payment address, or Wi-Fi password is printed as a pattern; the phone camera reads it back into text with no internet needed. The three big corner squares are landmarks that tell the camera where the code is and which way up, and built-in error correction carries backup information so up to about 30% can be damaged or covered and it still reads. Safety: a code is just text and text can lie — a sticker over a real payment code can send money to a stranger, so check the name your app shows before paying.",
+    "date": "2026-12-17",
+    "number": 44,
+    "status": "delivered",
+    "takeaway": "A QR code is text written in black-and-white bits, with corner landmarks for the camera and built-in backup data so it still reads when partly damaged.",
+    "tieIn": null,
+    "title": "How QR Codes Work: Text Written in Black and White"
+   },
+   {
+    "analogy": "Hearing thunder: you see lightning, count the seconds, and know roughly how far away the storm is. GPS does the same trick with radio waves — except it counts in billionths of a second, which is how it can locate you within a few metres.",
+    "category": "Foundations",
+    "concept": "GPS is a one-way conversation: about 30 satellites circle the Earth, each broadcasting \"I am at this exact position, and the time right now is exactly this.\" Your phone compares the time stamped on each message with when it arrived — that tiny delay, times the speed of light, tells it how far away each satellite is. Three satellites narrow you to a point on Earth, and a fourth fixes your phone's own clock error. The signals are extremely weak, which is why GPS struggles indoors and in tunnels.",
+    "date": "2026-12-18",
+    "number": 45,
+    "status": "delivered",
+    "takeaway": "GPS satellites broadcast \"where I am and what time it is,\" and your phone turns the signal delays from four or more of them into your position.",
+    "tieIn": null,
+    "title": "How GPS Works"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Foundations",
+    "concept": "Why solid-state storage is so much faster than a spinning hard disk.",
+    "date": "2026-12-19",
+    "number": 46,
+    "status": "coming",
+    "takeaway": "Coming tomorrow.",
+    "tieIn": null,
+    "title": "What Is an SSD and Why Is It So Fast?"
+   }
+  ]
+ },
+ "munger": {
+  "bonus": [
+   {
+    "date": "2026-11-12",
+    "meaning": "Bonus · Nov 12, 2026 · from Li Lu, “Global Value Investing and the Era,” Peking University, Dec 2024\n\nLi Lu is Munger's student — the only outside manager Munger ever trusted with his family's money. Three ideas to keep: wealth is a share of the whole, not an absolute number; modern civilization runs on sustained compounding growth; and the order never changes — understand a business deeply first, buy value far below price, then hold for the long term.\n\nHis question to carry with you: “Is my share growing, or only the number?”\n\nMaps to: #2 Circle of Competence · #5 Compounding · #6 Margin of Safety · #8 Second-Order Thinking",
+    "title": "Li Lu's Lecture, Distilled"
+   },
+   {
+    "date": "2026-11-20",
+    "meaning": "Bonus · Nov 20, 2026 · distilled from a post by @YsfPPoc\n\nTen drills for thinking more deeply. Don't do all ten daily — pick the one that fits the moment. One drill done honestly for 10 minutes beats ten skimmed.\n\n1. Steelman — Argue the other side at its strongest before you answer it.\n\n2. Pre-Mortem — Imagine it already failed. List why — then prevent what you can.\n\n3. Causal Chain — Ask “why?” five layers down to the real root.\n\n4. Feynman, Reversed — Teach it backwards, from the result to what had to happen first.\n\n5. Dialectical Journal — Thesis, strongest counter-case, then a synthesis that keeps what's true in both.\n\n6. Subtraction — Delete what's wrong first — before adding anything new.\n\n7. Model Cross-Check — One problem, four lenses: psychology, economics, base rates, systems.\n\n8. Slow Writing — Handwrite one question for 15 quiet minutes, once a week.\n\n9. Scenario Embedding — Drop a principle into a strange situation and find where it breaks.\n\n10. Cognitive Audit — Once a month: your 3 biggest judgments, the evidence you avoided, where you were most confident.\n\nThe 10-minute stack for a big decision: Pre-Mortem (3 min) → Subtraction (2 min) → Model Cross-Check (3 min) → Steelman (2 min). Then decide, and write the reason in one or two lines.\n\nMaps to: #1 Inversion · #4 Latticework · #6 Margin of Safety · #8 Second-Order · #9 Base Rates · #13 Confirmation Bias · #22 Two-Track",
+    "title": "Deep Thinking Toolkit — 10 Drills"
+   },
+   {
+    "date": "2026-12-03",
+    "meaning": "Bonus · Dec 3, 2026 · an essay in Munger's voice, from a post by @YsfPPoc\n\nAn investor did everything “right” — read the masters, never chased highs, only bought famous companies on pullbacks — and still lost money six times: Tencent, CATL, Alibaba, Zhipu, Zijin Mining, Nvidia. The moves looked right; the thinking underneath was wrong. An essay imagining Munger's voice — faithful to his thinking, not his actual words.\n\nTrap 1 · Anchoring — “It fell 30%, so it must be cheap.” A fall from the old peak is not a margin of safety — value is, not the old price.\n\nTrap 2 · The Too-Tough Pile — If you can't picture the company in three years, it isn't in your circle. “I don't know” is a decision.\n\nTrap 3 · Missing — The third trap fell in a gap between the original post's images. It is left blank here on purpose — not guessed.\n\nTrap 4 · Great story ≠ returns — Airlines changed the world and bankrupted investors. When everyone sees it, ask “and then what?”\n\nTrap 5 · Man with a Hammer — Reciting “good company, moat, buybacks” as a formula, while forgetting circle of competence and inversion.\n\nThe prescription — Cut your watchlist by 80%. Invert before buying. Run both tracks — price vs. value, and price vs. your own anchor.\n\nMaps to: #1 Inversion · #2 Circle · #4 Latticework · #6 Margin of Safety · #8 Second-Order · #15 Social Proof · #22 Two-Track",
+    "title": "Munger-Voice Investor Traps"
+   },
+   {
+    "date": "2026-12-08",
+    "meaning": "Bonus · Dec 8, 2026 · distilled from a post by @Penghui117, breaking down Li Lu's Timberland investment from his 2006 Columbia speech\n\nIn the 1998 Asian financial crisis, Timberland's stock fell to about $28. The market hated it: Asia exposure, almost no analyst coverage, shareholder lawsuits, and a family holding 40% of the shares but 98% of the voting rights. Li Lu bought anyway — and made about 6× in two years. The market's story and the company's reality were two different things, and he checked the reality. His method, in 8 steps:\n\n1 · Start cheap — PB and PE at historical lows earn a company a closer look. Cheap alone proves nothing.\n\n2 · Check the assets — Market cap ~$300M, roughly equal to book assets (~$100M cash + real estate) — and he verified the assets were real and sellable. That is a true margin of safety, not just “PB below 1.”\n\n3 · Check profitability — ~$800M revenue, 13% operating margin, roughly 50% return on invested capital. A bargain that cannot earn is a trap.\n\n4 · Check prospects in person — He visited stores: the boots had become a fashion item and kept selling out. Numbers on a page, then eyes on the ground.\n\n5 · Invert — Ask why the market priced it so low. Four fears: the Asia crisis, no analyst coverage, family control, lawsuits.\n\n6 · Size each fear with numbers — Footwear was 27% of the business, Asian footwear under 10% of that — so the “Asia risk” touched less than 2.7% of the company. The lawsuits, read one by one, were mostly repeated complaints.\n\n7 · Judge management as people — Reputation, honesty, whether they keep promises and treat shareholders fairly. A business is people, not just a balance sheet.\n\n8 · Sell when the crowd arrives — Bought at PE ~5; earnings grew ~30% a year. When the analyst meeting went from 3 attendees to a full room of 50–60, the value was re-recognized — and he sold. Buy where no one is asking; sell where voices are clamorous.\n\nThis is the latticework working as one machine — and a bridge into Friday's Buffett opener: Mr. Market is the crowd that mispriced Timberland at $28, then crowded back in at the top.\n\nToday's practice: Pick one company, tool, or idea you already like and invert it in one sentence: “What would make this lose half its value in three years — and how big is that risk, in numbers, not in headlines?” If you can't size the fear the way Li Lu sized Asia at under 2.7%, you don't understand the risk yet.\n\nMaps to: #6 Margin of Safety · #1 Inversion · #22 Two-Track · #2 Circle · #9 Base Rates · #13 Confirmation Bias · #15 Social Proof · #16 Authority · #25 Patience",
+    "title": "Li Lu and the Timberland Trade"
+   }
+  ],
+  "checklist": [
+   "Invert it — what would guarantee failure? List the ways this goes badly, then check you aren't already doing one. (Model #1)",
+   "Is this inside my circle? If you can't explain it simply, it's outside. Learn first, or walk away. (Model #2)",
+   "What are the incentives on every side? Follow the rewards — yours, theirs, and the platform's. (Model #3)",
+   "And then what? Ask it twice. The second ripple is usually the real cost. (Model #8)",
+   "What's the base rate? How often does this usually work — before your special story about this case. (Model #9)",
+   "Which biases are stacked on me right now? Name at least two pressures. If you can name them, they lose power. (Model #10 · Model #22)",
+   "Would I choose this fresh today, ignoring what's spent? Past cost is gone. Only the next hour and the next dollar count. (Model #18 · Model #19)",
+   "Is there a margin of safety? Would this still be OK if it turned out half as good as you hope? (Model #6)"
+  ],
+  "intro": "Lee's pocket latticework — one model a day, in plain English. Every card is a one-minute re-read: the line, the meaning, an everyday picture, where it showed up in real life, and the day's practice. Nov 12 – Dec 10, 2026 · series complete, 30 of 30 models.",
+  "models": [
+   {
+    "analogy": "A pilot doesn't start by asking how to fly beautifully. She runs a checklist of everything that could crash the plane — and removes each one first.",
+    "example": "Before a Kaggle session, don't ask how to use 30 GPU hours well. Ask how you would waste them completely: start a big job with no plan, leave a session running idle, download a model that doesn't fit. Avoid those three, and the week almost manages itself.",
+    "meaning": "Instead of asking how to succeed, ask what would guarantee failure — then avoid those things. Traps are easier to spot than genius moves.",
+    "number": 1,
+    "practice": "Pick one thing you're working on. Write down 3 ways it could fail — then check you aren't accidentally doing one of them.",
+    "quote": "“Invert, always invert.”",
+    "title": "Inversion"
+   },
+   {
+    "analogy": "A great noodle chef doesn't open a sushi restaurant just because sushi is popular. He knows his noodles. The chef who respects his circle keeps his restaurant alive.",
+    "example": "You've built a real circle: your Kaggle dual-T4 setup, Qwen-Image, which freebies are real. When a new model or deal shows up, the question isn't “is it exciting?” — it's “is it inside my circle, or am I guessing?” Li Lu said the same in his lecture: understand first, then decide.",
+    "meaning": "Everyone has a circle of things they truly understand — and a much bigger world outside it. Winning isn't about the biggest circle. It's about knowing exactly where yours ends.",
+    "number": 2,
+    "practice": "Draw three circles: “I understand well”, “I'm learning”, “I don't understand yet.” Put one thing in each. The list tells you where to play, where to study, and where to say no.",
+    "quote": "“Know your circle of competence, and stay inside it. The size of that circle is not very important; knowing its boundaries, however, is vital.”",
+    "title": "Circle of Competence"
+   },
+   {
+    "analogy": "A taxi driver paid by the trip takes the shortest route and picks up more passengers. Pay him by the hour instead, and suddenly he takes the long way. The driver didn't change — the incentive did.",
+    "example": "Your Kaggle quota — 30 hours a week — is an incentive: it pushes you to run bigger batches and pick the best model first. Free trials work the same way in reverse: companies are rewarded when you forget to cancel, so the auto-charge is the incentive at work.",
+    "meaning": "People follow rewards — even when they don't notice it. To predict behavior, don't ask about beliefs. Look at what someone gets paid for, praised for, or punished for.",
+    "number": 3,
+    "practice": "Before trusting advice or an offer, ask: “What does the other side gain if I say yes?” Write one sentence about a decision you made today.",
+    "quote": "“Show me the incentive and I'll show you the outcome.”",
+    "title": "Incentives"
+   },
+   {
+    "analogy": "A cook who only owns a wok fries everything — vegetables, eggs, even soup. His food is limited not by his skill, but by his one tool.",
+    "example": "Judging Qwen vs MOSS with three lenses — face quality, prompt-following, seconds per image — is latticework thinking. The hammer creeps in when every fix for a bad generation is “change the seed,” and you miss the real levers: the prompt, the framing, the model itself.",
+    "meaning": "One good idea is not enough. Munger built a latticework — big models from many fields, hanging together. With only one tool, you force every problem into its shape.",
+    "number": 4,
+    "practice": "Take one recent decision and re-judge it with a second model from this list. What changes?",
+    "quote": "“To a man with a hammer, everything looks like a nail.”",
+    "title": "The Latticework & the Man-with-a-Hammer Tendency"
+   },
+   {
+    "analogy": "A snowball rolling downhill. At the top it's the size of your fist. Each turn it picks up more snow — and the bigger it gets, the more it picks up. Time does the heavy lifting.",
+    "example": "One IT lesson a day became the ability to call a real API. One Munger model a day became this latticework. One Kaggle session at a time became a working AI setup on free GPUs. None of it came from one big day.",
+    "meaning": "Small gains, repeated again and again, grow into something huge — because each gain builds on the last. The secret is not the size of the step. It's that you never stop taking steps.",
+    "number": 5,
+    "practice": "Do one small useful thing today that you can repeat tomorrow — review one old lesson for 3 minutes. Then stop. Keep the snowball rolling.",
+    "quote": "“The first rule of compounding: never interrupt it unnecessarily.”",
+    "title": "Compounding"
+   },
+   {
+    "analogy": "Engineers build a bridge for 10,000 cars a day, but only allow 5,000 to cross. On a normal day the gap is wasted space. On the one bad day, that gap is why the bridge is still standing.",
+    "example": "You don't spend all 30 Kaggle GPU hours at once — you leave hours spare for retries, because a failed run is normal. Same with freebies: a deal is only worth it if it would still be worth it at half the value you hope for.",
+    "meaning": "Leave a cushion between what you pay (or risk) and what something is really worth. Your estimate will sometimes be wrong — the cushion keeps a small mistake from becoming a disaster.",
+    "number": 6,
+    "practice": "For one decision today ask: “Would this still be OK if it turned out half as good as I hope?” If yes, go ahead. If no, skip it or wait.",
+    "quote": "“The margin of safety is the secret of all sound investing.” (paraphrased)",
+    "title": "Margin of Safety"
+   },
+   {
+    "analogy": "Your phone battery. Spend 20% watching videos, and that 20% can't power the call you need later. Time and money work exactly the same way.",
+    "example": "One Kaggle hour spent on a test you don't need is one hour stolen from the batch that matters. An afternoon chasing a small freebie is an afternoon not spent learning or building.",
+    "meaning": "Every choice costs more than its price tag. The real cost of doing one thing is the best thing you didn't do instead. Every “yes” is a silent “no” to something else.",
+    "number": 7,
+    "practice": "Before your next choice, name the trade in one sentence: “If I do this, I give up ___.” That one sentence is the whole model.",
+    "quote": "“Opportunity cost is a huge filter in life.”",
+    "title": "Opportunity Cost"
+   },
+   {
+    "analogy": "Throw a stone into a pond. The splash is loud and obvious. But the ripples travel outward, hit the shore, and bounce back. If you only watch the splash, you miss half the story.",
+    "example": "A free trial feels like a step-one win — then the auto-charge arrives. A free cloud PC feels like a win — then InstaBox's 30-minute idle pause kills it mid-task. An 18 GB model download feels free — then you learn it doesn't persist, and every session starts with a re-download.",
+    "meaning": "First-order thinking sees the immediate effect — the splash. Second-order thinking follows the chain — the ripples that come after. Most big mistakes come from stopping at step one.",
+    "number": 8,
+    "practice": "Pick one thing you plan to do tomorrow. Write down one “and then what?” consequence. Just one ripple.",
+    "quote": "“And then what?”",
+    "title": "Second-Order Thinking"
+   },
+   {
+    "analogy": "If it rains on 2 days out of 10 in Shanghai in November, your base rate for rain today is 20%. Dark clouds adjust it up; clear sky adjusts it down. You don't start at 50/50 just because you feel unsure.",
+    "example": "Large model files usually don't persist on Kaggle — the 20 GB cap means most big sets need a fresh download. History says plan for re-download time and check the size first, instead of hoping “maybe it will fit.”",
+    "meaning": "Use how often something happens in general as your starting point, not just how it looks in this one case. The outside view beats your inside feeling about your own case.",
+    "number": 9,
+    "practice": "Pick one decision today. Look up the base rate first — “how often does this actually work?” — start there, then adjust. Three minutes, tops.",
+    "quote": "“Start with the base rate, then adjust for the specifics.” (paraphrased)",
+    "title": "Base Rates (Outside View)"
+   },
+   {
+    "analogy": "One drum is loud. A drum plus a bass plus a trumpet plus a singer, all at once, shakes the whole room. Each alone is manageable. Together, they overwhelm you.",
+    "example": "A freebie claim that feels urgent: scarcity says “only 100 left!” Authority says “a famous account posted it!” Social proof says “everyone is claiming it!” Envy whispers “others will get it and you won't.” All four together, and your finger clicks sign up before you've read the fine print.",
+    "meaning": "One bias alone nudges you a little. When two or three hit at the same time, the effect isn't 1 + 1 — it compounds into something much bigger. Munger's famous example: the open-outcry auction.",
+    "number": 10,
+    "practice": "When the urge to click, claim, or buy appears, pause 10 seconds and name at least two pressures working on you. If you can name two, wait 10 minutes before deciding.",
+    "quote": "When several psychological tendencies combine, they multiply rather than add.",
+    "title": "Lollapalooza Effect"
+   },
+   {
+    "analogy": "Two neighbors with the same small garden. One grows a bigger tomato. Suddenly the other is unhappy — not because his tomatoes are bad, but because the comparison changed. His garden didn't change at all.",
+    "example": "Someone posts a faster GPU, a better free trial, or a prettier image in one try. Your own setup works fine — Qwen3-Coder at 67 tokens per second, images that look great — but the comparison makes it feel like you're behind. The other person's win is not your loss.",
+    "meaning": "Greed wants more. Envy wants more than the other person. It changes your goal from “do well” to “beat him” — and good decisions turn bad.",
+    "number": 11,
+    "practice": "Catch yourself comparing once in the next 24 hours. Write one line: “My own progress today is ___.” Measure yourself against your yesterday, not someone else's today.",
+    "quote": "“It is not greed that drives the world, but envy.”",
+    "title": "Envy Tendency"
+   },
+   {
+    "analogy": "A dog with a bone. It will fight much harder to keep the bone it already has than it ever fought to get it in the first place. The bone didn't change — the feeling of “mine” did.",
+    "example": "Your YouTube Premium trial ends Dec 11 and the Wen Zhao trial ends Dec 14. When a trial ends it feels like something is being taken away — so the urge to keep paying is strong. But nothing was taken. You're simply back where you were before the trial. Same sting when Kaggle GPU hours run out: you never owned those hours.",
+    "meaning": "Once something is ours, our brain treats losing it as a threat. We hold on too long, fight too hard, and refuse to let go — even when letting go is the smart move.",
+    "number": 12,
+    "practice": "Pick one trial about to end and ask: “If I didn't have this already, would I pay this price to start it today?” If no, set a reminder to cancel before the charge date.",
+    "quote": "Losing $100 hurts about twice as much as gaining $100 feels good. (paraphrased)",
+    "title": "Deprival Super-Reaction Tendency"
+   },
+   {
+    "analogy": "A lawyer argues one side and hides the weak points. A judge weighs both sides and finds the truth. Confirmation bias turns us all into lawyers for our own opinions. Be the judge.",
+    "example": "The AMD Token Lab claim looked real — a genuine program page, people posting about it — so it was tempting to notice only success stories and discount four failed sign-up attempts, yours included. The failures were the real evidence. You shelved it anyway: the judge won over the lawyer.",
+    "meaning": "Once we believe something, our brain collects only the evidence that agrees — and quietly ignores the rest. We don't test our idea; we defend it. The stronger the belief, the more wrong we can be while feeling more certain.",
+    "number": 13,
+    "practice": "Pick one belief you hold right now. Write down one piece of evidence against it. Just one honest line. If you can't find any, that's the bias talking — look harder.",
+    "quote": "Darwin kept a notebook of evidence against his own theory — Munger praised the habit.",
+    "title": "Confirmation Bias"
+   },
+   {
+    "analogy": "Plane crashes make the news for days. Car accidents barely make the local page. So people fear flying more than driving — even though driving is far more dangerous, mile for mile.",
+    "example": "One viral post about a failed free GPU, or one amazing first-try image, sticks for weeks. The quiet truth — most free tiers work fine, most generations need a few takes — fades, because it was never dramatic. One vivid AMD rejection can make every free API feel like a scam, despite five working freebies claimed.",
+    "meaning": "We judge how likely something is by how easily an example comes to mind. Vivid, recent, emotional stories feel frequent. Quiet, boring facts feel rare — even when they're far more common. Memory is a highlight reel, not a fair sample.",
+    "number": 14,
+    "practice": "When a vivid example pops into your head, pause and ask: “How often does this actually happen?” That's Base Rates (#9) coming back to help.",
+    "quote": "What is easily available in your mind feels common — even when it isn't. (paraphrased)",
+    "title": "Availability Bias"
+   },
+   {
+    "analogy": "Two restaurants side by side. One is packed, one is empty. Most people pick the packed one. Sometimes the food is better. Sometimes the crowd is a tour bus, a discount, or pure habit. The line tells you what other people did, not whether the food is good.",
+    "example": "Felix's post made the AMD Token Lab claim feel like everyone was signing up and getting free access. The excitement was contagious. But the form rejected the attempts four times, and rejected yours the same way. The crowd's confidence was not evidence — the official page was.",
+    "meaning": "Humans are herd animals. A crowd rushing one way feels like evidence — as if everyone else already checked the facts. Usually they didn't. It's just a crowd.",
+    "number": 15,
+    "practice": "Next time a post makes everyone rush — a freebie, a new model, a hot deal — wait 10 minutes and check the official page yourself before you sign up.",
+    "quote": "When everyone around you is doing the same thing, your brain treats it as the safe thing to do — even when it's wrong. (paraphrased)",
+    "title": "Social Proof Tendency"
+   },
+   {
+    "analogy": "A doctor in a white coat and a stranger on the street say the exact same thing: “Take this pill.” You obey the doctor without reading the label, and ignore the stranger. The words didn't change. Only the coat did.",
+    "example": "The AMD claim again, from the other side: a well-known creator + a big brand + a crowd made it feel real. It failed four times. Contrast your Kaggle habit: when someone claims 68 tokens per second, you don't believe the post — you measure it yourself. Your own test beats any title.",
+    "meaning": "We trust people who look important — famous experts, big companies, popular accounts — and skip thinking. A claim from an authority feels true before we check it. Authority is not evidence, but our brain treats it as if it were.",
+    "number": 16,
+    "practice": "Pick one claim from a big account today and ask: “What is the evidence — not who said it?” If there's no evidence you can check, treat it as a rumor.",
+    "quote": "“The mere presence of an authority figure can make you do something you wouldn't otherwise do.”",
+    "title": "Authority-Misinfluence Tendency"
+   },
+   {
+    "analogy": "A store clerk hands you a free coffee while you browse. You came in to look, not to buy — but now leaving empty-handed feels awkward. The coffee wasn't free. It bought a feeling of debt.",
+    "example": "You meet this constantly in freebie hunting: the Wen Zhao trial, InstaBox free PC time, PerkRadar feeds — each gives something first. That first gift can nudge you to keep a subscription you barely use, or chase more “free” deals just to stay in the loop.",
+    "meaning": "When someone gives you something small first — a freebie, a gift, a sample — your brain feels a nagging urge to give back or stay loyal. The gift creates a quiet sense of debt, and the debt steers your decisions.",
+    "number": 17,
+    "practice": "Notice one free thing you used today. Ask: “Would I pay for this if the free part vanished?” Write the answer in one line and move on.",
+    "quote": "Show me the favor, and I'll show you the pull to return it. (paraphrased)",
+    "title": "Reciprocity Tendency"
+   },
+   {
+    "analogy": "You walk into a maze for ten minutes, then refuse to turn back — because you're already inside. The exit is behind you, but going back feels like wasting the ten minutes. So you push deeper, in the wrong direction.",
+    "example": "The good side: once you decided to run Qwen3-Coder 30B on Kaggle, you followed through — llama.cpp, the retest, the tunnel plan. The trap avoided: after the hotel 7103 Wan clip came out too ugly — real quota spent — you rejected it and stopped the chain instead of pushing on just because you'd started.",
+    "meaning": "An early “yes” becomes glue. We said it, we chose it, people saw us choose it — so we keep going, because changing our mind feels like admitting we were wrong. New evidence gets ignored.",
+    "number": 18,
+    "practice": "Pick one decision from earlier this week: “If I were deciding fresh today, would I still choose this?” If no, write down the new choice in one line.",
+    "quote": "Once people make a commitment, they work hard to stay consistent with it — even when the facts change. (paraphrased)",
+    "title": "Commitment & Consistency Tendency"
+   },
+   {
+    "analogy": "You buy a movie ticket, and the film is terrible in the first ten minutes. Staying two more hours doesn't make the ticket cheaper — it only wastes two more hours. The ticket money is gone either way.",
+    "example": "You did this with the Zi Ling KTV dance video: after three failed attempts where the character kept changing, you said “drop it here” instead of burning more Kaggle quota. Same with the 7103 clip — you kept the good still, without paying more for the bad video.",
+    "meaning": "A sunk cost is money, time, or effort you cannot get back. The mistake is letting it push you to keep spending more on something that isn't working. A good decision looks only forward: what will the next hour, or the next dollar, buy?",
+    "number": 19,
+    "practice": "Pick one thing you're still doing mainly because you already spent time or money on it. Ask: “If I had spent nothing yet, would I start this today?” If no, stop tonight.",
+    "quote": "“The money you've already spent is gone. Don't let it make your next decision.”",
+    "title": "Sunk Cost"
+   },
+   {
+    "analogy": "A basketball player scores 40 points one night and 8 the next. He didn't become a superstar, then forget how to shoot. His true level is near the middle — around 20 — and both extremes pull back toward it.",
+    "example": "Qwen-Image batches swing: 16 out of 16 one time, a hem missed three times out of four another — but the next batch lands near your average. Same with speed: 66–72 tokens per second warm is the peak, not the everyday number; the first cold answer ran at about 10.",
+    "meaning": "When something performs unusually well — or unusually badly — the next result usually lands closer to normal. Luck plays a big role in extremes, and luck doesn't repeat. The mistake is planning as if a hot streak (or a cold one) is the new normal.",
+    "number": 20,
+    "practice": "Think of one result that felt unusually good or bad this week. Ask: “What would the average version of this look like?” Write that one line down.",
+    "quote": "Extreme results tend to drift back toward average. (paraphrased)",
+    "title": "Regression to the Mean"
+   },
+   {
+    "analogy": "Imagine a class where only the students who passed the exam are asked how they studied. “I just read the book once!” they say. You never hear from the fifty who failed — and some of them read the book once too.",
+    "example": "On X you see first-try successes: a free GPU running, a great freebie, a beautiful video. You don't see the hundreds of failed runs behind each one — including your own dead ends: Ollama at only 5 tokens per second, three failed KTV attempts, the AMD form rejected four times. Your Kaggle wins came after all of that.",
+    "meaning": "Studying only the people, companies, or ideas that survived — and forgetting all the ones that failed and disappeared — makes the world look much easier and luckier than it really is. The failures hold most of the truth, but they leave no trace.",
+    "number": 21,
+    "practice": "Think of one thing you tried recently that didn't work. Write down one sentence about what it taught you. That sentence is the data the survivors never share.",
+    "quote": "“The survivors are the ones who tell the stories.” (paraphrased)",
+    "title": "Survivorship Bias"
+   },
+   {
+    "analogy": "A pilot landing a plane at night. One track is the instruments — speed, height, fuel. The other is the pilot's own state — tired, scared, overconfident? Trusting only the instruments can still crash if he's too tired to read them. Trusting only his gut can fly straight into the ground.",
+    "example": "The Oracle retry: rational track — one clean attempt on your own phone and home Wi-Fi, no VPN, Tokyo as home region. Psychological track — the urge to hammer the form again because the rejection stung; that's Deprival Super-Reaction (#12) and Commitment (#18) pushing you. The two tracks agree: wait, then one careful try.",
+    "meaning": "One track asks, “What do the facts say?” The other asks, “What is my mind doing to me right now?” Most people run only one. A decision is sound only when it survives both — logic and evidence on one side, your biases (envy, loss aversion, social proof, sunk cost) on the other.",
+    "number": 22,
+    "practice": "Pick one decision you're facing today. Write two short lines: “Rational track:” (the facts) and “Psychological track:” (the feeling or bias pulling you). If the two lines disagree, wait before you act.",
+    "quote": "Run two tracks at once: the rational track and the psychological track. (paraphrased)",
+    "title": "Two-Track Analysis"
+   },
+   {
+    "analogy": "Pilots fly planes every day, and they still use a checklist before takeoff. Not because they don't know how to fly — but because one forgotten switch can ruin everything.",
+    "example": "Before a Kaggle session, a 30-second check saves hours: model file downloaded? VRAM enough? GPU quota left this week? One missed check and you burn a session re-downloading an 18 GB model. Same for freebie claims: is it really free, does it need a card, does it auto-renew?",
+    "meaning": "Most big losses don't come from a lack of genius. They come from simple, avoidable mistakes — the kind you already know better than to make. A checklist turns “I know this” into “I actually checked this.”",
+    "number": 23,
+    "practice": "Write a 5-item checklist for something you do often — starting a Kaggle notebook, claiming a freebie, sending an important email. Keep it to one phone screen, and use it next time.",
+    "quote": "“It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.”",
+    "title": "Checklists & Avoiding Stupidity"
+   },
+   {
+    "analogy": "Two castles, same stone walls. One sits on flat open ground — any army can walk right up. The other sits behind a wide, deep moat. Same castle, same soldiers — but one survives every siege. The walls are the product. The moat is the protection.",
+    "example": "The free Kaggle GPU is not a moat — anyone can claim one. Your moat is what you built on top: the tuned llama.cpp recipe running Qwen3-Coder at 66–72 tokens per second, the saved 18 GB model file, the measured knowledge of which tool wins which job. A stranger with the same GPU starts from zero. You start from a working system.",
+    "meaning": "A moat is a lasting edge that keeps competitors out — a strong brand, a network nobody can copy, costs nobody can match, or customers who can't easily leave. Without a moat, any good profit gets competed away.",
+    "number": 24,
+    "practice": "Name one thing that makes your setup hard to copy — one recipe, one measured result, one habit. Then ask: “How do I make this moat wider?” One honest answer, under 5 minutes.",
+    "quote": "In business, look for economic castles protected by unbreachable moats. (paraphrased)",
+    "title": "Moats & Competitive Advantage"
+   },
+   {
+    "analogy": "Planting a mango tree. You dig the hole once, plant it, water it. Then you wait. If you dig it up every week to check the roots, you kill it. Trading in and out of stocks is digging up the tree. The waiting IS the work.",
+    "example": "Your freebie hunting. You claimed Kaggle and Colab once, and they keep paying you back every week — free GPU hours, no new effort. The temptation is to chase every new offer that pops up. But the best deals are often the ones you already have: sit on them, use them well, and let them compound. Same with your daily lessons — a little English every day, no drama, and a year later the change is huge.",
+    "meaning": "Most investors think success comes from acting — buying low, selling high, trading often. Munger says the opposite. Once you find a wonderful business at a fair price, the hardest and most profitable move is to do nothing. Just sit. Let the business grow, let the profits compound, year after year. Constant trading feels like work, but it mostly creates fees, taxes, and mistakes.",
+    "number": 25,
+    "practice": "Pick one good thing you already own or do — your Kaggle setup, your daily lesson habit, a solid free tool. Write down: “I will not change, replace, or tinker with this for 30 days.” Then leave it alone. (Under 2 minutes.)",
+    "quote": "“The big money is not in the buying and selling, but in the waiting.”",
+    "title": "Sit on Your Ass Investing / Patience"
+   },
+   {
+    "analogy": "A hammer — a child can use it, it never needs an update, and it works on a thousand different jobs. A fancy multi-tool looks smarter, but when you need to drive a nail, the hammer wins.",
+    "example": "Your daily learning runs on this model — one IT concept a day, one Munger model a day, a simple routine repeated for weeks that compounds into real knowledge. Same with your Kaggle work — one good model, one clear setup, used again and again instead of chasing a new model every week.",
+    "meaning": "Most people chase complicated answers. Munger did the opposite. Find one simple idea that is true — and then use it seriously, everywhere, for years. Simplicity is not laziness. It is power. One simple idea you actually use beats ten clever ideas you never act on.",
+    "number": 26,
+    "practice": "Pick ONE simple idea from this series (inversion is a good one) and use it on one real decision today — ask “What would make this fail?” and write the answer in one sentence, under five minutes.",
+    "quote": "“Take a simple idea and take it seriously.”",
+    "title": "Simplicity & Taking a Simple Idea Seriously"
+   },
+   {
+    "analogy": "A doctor who only knows one test will order that test for every patient. A doctor who knows ten tests, and when each one lies, picks the right one. Your mind works the same way: each discipline is a different test for the same problem.",
+    "example": "Lee already learns like this without noticing. His Kaggle GPU work mixes computer science (llama.cpp, ComfyUI), statistics (which model is actually faster, not just louder), and economics (free quotas, cost per hour). His freebie hunting mixes psychology (why a deal feels urgent) and incentives (who pays for “free”). No single subject explains any of it — the mix does.",
+    "meaning": "One tool is never enough. Munger said the best thinkers carry a “latticework” of big ideas from many fields — psychology, math, biology, history, engineering, economics — and use them together. A single idea from one field can mislead you; several ideas from different fields, pointing the same way, rarely do.",
+    "number": 27,
+    "practice": "Pick one small problem from today — for example, why a render was slow, or whether a free offer is worth it — and explain it with two different lenses: one technical (how does it work?) and one human (what are the incentives?). Two sentences, under 5 minutes.",
+    "quote": "“You must have the models in your head, from many different disciplines, so you can see the world clearly. Take a simple idea and take it seriously.”",
+    "title": "Multidisciplinary Learning"
+   },
+   {
+    "analogy": "Like a phone with a dying battery in the cold — the screen dims, apps crash, and it shuts off at 20%. The phone is not broken; it is just running on empty. Your brain does the same under stress or exhaustion.",
+    "example": "A late-night Kaggle session — hours in, tired, quota ticking down — is when you are most likely to hit run on a bad prompt, delete the wrong file, or claim a freebie on impulse. A countdown timer on a freebie does the same thing: the rush makes you skip the fine print. And never make a big money decision when you are stressed, sad, or sleep-deprived.",
+    "meaning": "Your mind works well on a calm day, but stress, sadness, and chemicals change how it works. Under pressure you grab the first answer, ignore evidence, and cling to a bad plan. Grief makes a loss feel bigger than it is. Alcohol, drugs, and even too little sleep lower your judgment before you notice it.",
+    "number": 28,
+    "practice": "Before bed tonight, write down one decision you made today while tired or rushed — just one line. Then ask: “Would I make the same choice tomorrow morning, rested?”",
+    "quote": "“When stress, grief, or chemicals take over, the brain stops thinking and starts reacting.” (paraphrased)",
+    "title": "Influence of Stress, Grief and Chemical Tendencies"
+   },
+   {
+    "analogy": "A reason is like a key. A locked door — someone's “no” — swings open the moment you hold up a key. Most of us never stop to check whether the key actually fits the lock.",
+    "example": "When Lee claims a free GPU or a new freebie, the page often says “free for a limited time” — that little “because” pushes the click before he has checked the terms. And when he picks a model to run on Kaggle, the question to ask is: “Why this model — because the benchmark is real, or because a post gave me a nice-sounding reason?” The habit cuts both ways: give clear reasons when you want people to act, and demand real reasons before you act yourself.",
+    "meaning": "Human brains are built to respond to reasons. The moment we hear “because...”, we relax and say yes — even when the reason is weak or empty. Psychologist Ellen Langer proved it: people let a stranger cut in line at a photocopier when she said, “May I use the machine, because I need to make copies?” The reason added nothing, yet it worked almost as well as a real excuse. Munger saw this everywhere: a team works harder when it knows why, a customer buys when the reason is clear, a student learns faster when the teacher explains the why, not just the what. But the same wiring makes us easy to fool: a smooth-sounding reason can sell a bad decision.",
+    "number": 29,
+    "practice": "The next time you catch yourself agreeing to something — a download, a claim, a purchase — pause for ten seconds and ask: “What is the real why here?” If you can't state it in one honest sentence, wait until you can.",
+    "quote": "“Give people a reason, and they will do almost anything. Leave the reason out, and even a good idea dies.” (paraphrased)",
+    "title": "Reason-Respecting Tendency & the “Why?” Habit"
+   },
+   {
+    "analogy": "A lattice is many thin sticks woven together. One stick breaks easily; woven together they hold real weight. Your 29 models work the same way.",
+    "example": "Before claiming a new freebie or starting a Kaggle project, run the lattice for two minutes: invert (what could go wrong with my account?), incentives (why is this free?), margin of safety (am I risking anything I cannot lose?), opportunity cost (is this worth my GPU hours?), patience (must I decide today?). Five questions, most bad deals die right there.",
+    "meaning": "One model alone is a single tool. The power comes from running several models together on the same decision, like a checklist: Invert it (#1) — how could this fail? Circle of Competence (#2) — do I really understand this? Incentives (#3) — who gains what? Margin of Safety (#6) — what if I am wrong? Second-Order Thinking (#8) — and then what? Base Rates (#9) — how often does this usually work? Bias check (#11–#18) — is envy, social proof, or sunk cost pushing me? Two-Track Analysis (#22) — what do the facts say, and what is my psychology adding? Patience (#25) — can I simply wait? And always ask “Why?” (#29).",
+    "number": 30,
+    "practice": "Pick one real decision you face this week. Write down five lattice questions for it — invert, incentives, margin of safety, second-order, why — and answer each in one line. That page is your personal latticework in action.",
+    "quote": "“You must know the big ideas in the big disciplines, and use them routinely — all of them, not just a few.”",
+    "title": "Review Day: Lee's Personal Latticework"
+   }
+  ]
+ },
+ "buffett": {
+  "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
+  "delivered": 7,
+  "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
+  "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
+  "principles": [
+   {
+    "analogy": "Think of a neighbour who offers to buy your house every morning. On Monday he is cheerful and offers too much. On Tuesday he is gloomy and offers too little. Would you move out on Tuesday? No. You know what your home is worth to you. His mood is information, not an order.",
+    "date": "2026-12-11",
+    "example": "You already practise this, Lee, when you hunt freebies. A deal appears, other people rush, and the noise makes it feel urgent. But some offers are gold, like your free Kaggle GPU, and some are only noise. You check the real value first, then decide. That connects to Munger #15, Social Proof: the crowd's mood is not proof.",
+    "meaning": "This idea came from Buffett's teacher, Benjamin Graham. Imagine you own a small business with a partner named Mr. Market. Every day, he knocks on your door and offers a price: today he will buy your share for a lot of money; tomorrow, in a bad mood, he offers almost nothing. The business itself has not changed. Only his mood has. That is the stock market. Prices jump up and down because people feel greedy, afraid, excited, or bored — not always because a company became better or worse that day. A wise investor uses Mr. Market when his price is useful, and ignores him when it is silly. You never have to trade just because he knocked.",
+    "number": 1,
+    "practice": "Think of one price, deal, or offer you saw today. Write one sentence: “To me, this is really worth ___ because ___.” Decide from that sentence, not from other people's excitement.",
+    "quote": "“Mr. Market is there to serve you, not to guide you.”",
+    "title": "Mr. Market"
+   },
+   {
+    "analogy": "Think of a swimming pool with depth markers. Inside the shallow end, your feet touch the floor and you can judge every step. Swim past the marker without noticing, and suddenly the floor is gone. The water did not change — your knowledge of where you stand did.",
+    "date": "2026-12-12",
+    "example": "Your circle is growing around Kaggle GPUs, Qwen-Image, and video workflows: you know what a T4 can do, how long a take should run, and when a result is truly good. That is real competence, earned by testing. When a new freebie or model appears outside that circle, the Buffett move is not to chase it or reject it forever — it is to label it honestly: \"outside, for now,\" then learn cheaply before committing time or money. This is Munger Model #2 with Buffett's stress on the edge: knowing where your knowledge stops.",
+    "meaning": "You do not need to understand every business, technology, or opportunity. You only need a few areas you truly understand — and the honesty to say \"I don't know\" outside them. A small circle is fine. Trouble starts when you pretend the circle is bigger than it is.",
+    "number": 2,
+    "practice": "Draw two columns, \"Inside my circle\" and \"Outside, for now.\" Put three things in each. Keep the outside list — it is your map for what to learn next, one small test at a time.",
+    "quote": "“The size of that circle is not very important; knowing its boundaries, however, is vital.”",
+    "title": "Circle of Competence"
+   },
+   {
+    "analogy": "Think of two pairs of shoes. One costs ¥50 and falls apart in a month. The other costs ¥300 and stays comfortable for three years. The ¥50 pair looked cheaper, but you must buy it again and again. The ¥300 pair was the real bargain, because you paid once and received years of use.",
+    "date": "2026-12-13",
+    "example": "This is why some \"free\" things are expensive. Kaggle's free GPU costs ¥0 and gives you hours of real work — price near zero, value huge. But a free offer that eats a whole evening of sign-ups and gives you a tool you never use also costs ¥0, yet its real price was your time. This connects to Munger #7, Opportunity Cost, and Munger #6, Margin of Safety: always leave a clear gap between value and price.",
+    "meaning": "Price and value are two different things. Price is the number on the tag — the money, time, and effort you give. Value is what the thing does for you over time. A low price is not automatically a good deal, and a high price is not automatically a bad one. A good decision is simple: the value you get is clearly bigger than the price you pay.",
+    "number": 3,
+    "practice": "Pick one thing you bought recently, or one you want to buy. Write two short lines: \"Price I pay:\" (money plus time) and \"Value I get:\" (how often, and for how long). If the second line looks weak, wait one day before buying.",
+    "quote": "“Price is what you pay. Value is what you get.”",
+    "title": "Price Is What You Pay, Value Is What You Get"
+   },
+   {
+    "analogy": "Think of carrying a bucket of water up a hill. Filling it is slow, drop by drop. One big hole in the bottom can empty it in a minute. Protecting the bucket matters more than finding a faster tap.",
+    "date": "2026-12-14",
+    "example": "You already do this with freebies: you try the free GPU and the free cloud box, but you do not add a card or store secrets there, so a bad surprise cannot become a real loss. Same with Kaggle quota — test small first, then spend the hours. This connects to Munger #6, Margin of Safety: leave room for being wrong.",
+    "meaning": "This does not mean a price can never fall for a while. It means: do not take a permanent loss you cannot recover from. The math is cruel — if you lose 50%, you need a 100% gain just to get back to where you started. A small loss is easy to repair; a deep hole is very hard to climb out of. So before asking \"How much can I make?\", ask first: \"How much can I lose, and can I survive being wrong?\"",
+    "number": 4,
+    "practice": "Pick one decision in front of you — money, time, or an account. Write one line: \"If this goes wrong, the worst I lose is ___.\" If that number scares you, make the step smaller.",
+    "quote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.”",
+    "title": "Rule No. 1: Never Lose Money"
+   },
+   {
+    "analogy": "Think of an old film camera with only 20 photos left on a trip. You do not waste shots on every street corner. You look, you wait, and you press the button only when the scene is truly worth keeping. A phone with unlimited photos makes us careless; a limited roll makes us see better.",
+    "date": "2026-12-15",
+    "example": "Lee, you see this with free offers and GPU projects. New freebies appear every week, but your evenings are limited. Claiming everything would burn your time on small wins. Choosing a few big ones — Kaggle's free GPU, Colab, Cloady — and using them deeply is the punch-card way. This connects to Munger Model #7, Opportunity Cost: every punch you spend is a punch you cannot spend elsewhere.",
+    "meaning": "If you could make only 20 big decisions in your whole life, you would think very hard before each one. You would wait for the truly good chances and ignore the merely okay ones. Buffett's point is not the number 20 — it is the discipline: treat every important choice as if your punches are limited, because your time, money, and attention really are.",
+    "number": 5,
+    "practice": "Think of one decision waiting for you now — a purchase, a project, a sign-up. Ask: \"Is this worth one of my 20 punches?\" If the answer is not a clear yes, wait one day before deciding.",
+    "quote": "“I could improve your ultimate financial welfare by giving you a ticket with only 20 slots in it, so you had 20 punches — representing all the investments you got to make in a lifetime.”",
+    "title": "The 20-Punch Card"
+   },
+   {
+    "analogy": "Think of two drivers in heavy rain. One knows every road by heart, but drives fast and turns the wheel suddenly. The other knows less, but slows down, keeps a safe distance, and stays calm. In bad weather, the second driver is safer. Investing has bad weather too.",
+    "date": "2026-12-16",
+    "example": "When Oracle rejected the sign-up and AMD's form kept failing, you did not keep hammering the same button. You waited or shelved it. That protected your accounts and your time. This connects to Munger #25, Sit on Your Ass Investing, and #15, Social Proof: do not move just because you feel pressure.",
+    "meaning": "Intelligence helps you understand a business. Temperament decides what you do when prices fall, news is scary, or everyone else is rushing to buy. A smart person who panics can still make a poor decision. A calm person who waits, checks the facts, and follows a simple plan often does better.",
+    "number": 6,
+    "practice": "Write down one decision you feel rushed about. Under it, write: \"I will wait 24 hours, then check the facts again.\" Put the note where you will see it tomorrow.",
+    "quote": "Buffett often says you don't need a high IQ; you need the right temperament.",
+    "title": "Temperament over Intellect"
+   },
+   {
+    "analogy": "A tiny snowball at the top of a hill picks up a little snow with every roll. Near the bottom it is huge, and each roll adds more than the last — not because you push harder, but because the ball is bigger.",
+    "date": "2026-12-17",
+    "example": "Your daily English and IT lessons work this way. One lesson feels small, but after 44 lessons the ideas connect, and each new lesson is easier to learn. The 30 Munger models did the same. This is Munger Model #5, Compounding — Buffett adds the picture: find wet snow, then protect the long hill.",
+    "meaning": "Small gains, repeated for a long time, grow into big results. Each gain earns its own gains, so growth speeds up. Starting early and not interrupting matters more than starting big. \"Wet snow\" is something good that sticks; a \"long hill\" is many years of time.",
+    "number": 7,
+    "practice": "Pick one snowball you want to keep rolling — English, IT, or saving. Do its smallest 5-minute version tonight, and write down tomorrow's smallest step so the hill stays unbroken.",
+    "quote": "“Life is like a snowball. The important thing is finding wet snow and a really long hill.”",
+    "title": "The Snowball"
+   }
+  ],
+  "total": 20,
+  "upcoming": [
+   {
+    "date": "2026-12-18",
+    "number": 8,
+    "title": "Be Fearful When Others Are Greedy"
+   },
+   {
+    "date": "2026-12-19",
+    "number": 9,
+    "title": "Wonderful Company at a Fair Price"
+   },
+   {
+    "date": "2026-12-20",
+    "number": 10,
+    "title": "Intrinsic Value"
+   },
+   {
+    "date": "2026-12-21",
+    "number": 11,
+    "title": "Owner Earnings"
+   },
+   {
+    "date": "2026-12-22",
+    "number": 12,
+    "title": "Time Is the Friend of the Wonderful Business"
+   },
+   {
+    "date": "2026-12-23",
+    "number": 13,
+    "title": "Diversification Is Protection Against Ignorance"
+   },
+   {
+    "date": "2026-12-24",
+    "number": 14,
+    "title": "Our Favorite Holding Period Is Forever"
+   },
+   {
+    "date": "2026-12-25",
+    "number": 15,
+    "title": "Cash as an Option"
+   },
+   {
+    "date": "2026-12-26",
+    "number": 16,
+    "title": "Read 500 Pages a Day"
+   },
+   {
+    "date": "2026-12-27",
+    "number": 17,
+    "title": "It Takes 20 Years to Build a Reputation"
+   },
+   {
+    "date": "2026-12-28",
+    "number": 18,
+    "title": "The Best Investment Is in Yourself"
+   },
+   {
+    "date": "2026-12-29",
+    "number": 19,
+    "title": "Only Buy What You'd Own if the Market Closed for 10 Years"
+   },
+   {
+    "date": "2026-12-30",
+    "number": 20,
+    "title": "Review Day: Lee's Buffett Checklist"
+   }
+  ]
+ }
+}
