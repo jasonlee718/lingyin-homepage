@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:35:05Z",
+ "generatedAt": "2026-12-19T13:22:32Z",
  "it": {
   "delivered": 46,
   "lessons": [
@@ -831,7 +831,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 8,
+  "delivered": 9,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -914,15 +914,20 @@
     "practice": "Pick one thing people are excited about right now — a game, a tool, or a deal. Write two lines: \"Why is everyone excited?\" and \"What is it worth to me?\" Then wait one day before deciding.",
     "quote": "“Be fearful when others are greedy and greedy when others are fearful.”",
     "title": "Be Fearful When Others Are Greedy"
+   },
+   {
+    "analogy": "Think of two umbrellas. One costs ¥20 and breaks in the first strong wind. The other costs ¥80, opens smoothly, and survives three rainy seasons. The cheap one was not cheap — you buy it again and again, and you still get wet. But if the good umbrella costs ¥800, that is no longer a fair price. Wait, or walk away.",
+    "date": "2026-12-19",
+    "example": "The same is true of your tools. A free model or service that fails often, follows your prompt badly, and wastes your evening is \"cheap\" in money but expensive in time. Kaggle with Qwen-Image is slower on the first run, yet it understands your prompt and gives you portraits you can actually use. That is wonderful quality at a fair price — paid in minutes, not money. This is also where Munger changed Buffett: quality over bargain-hunting.",
+    "meaning": "Young Buffett loved very cheap, weak companies — \"cigar butts\" with one last puff of value. Charlie Munger taught him a better game: buy quality that lasts. A wonderful company earns good money year after year, customers keep coming back, and competitors cannot easily copy it. A fair price still matters — wonderful does not mean \"pay anything.\" But quality comes first, price second. A cheap, weak company often stays weak, and it eats your time and money while you wait.",
+    "number": 9,
+    "practice": "Pick one tool or service you use often. Write two lines: \"Wonderful, or just cheap?\" and \"What does it really cost me in time?\" Then decide: keep it, replace it, or wait for a fair price.",
+    "quote": "“Far better to buy a wonderful company at a fair price than a fair company at a wonderful price.”",
+    "title": "Wonderful Company at a Fair Price"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-19",
-    "number": 9,
-    "title": "Wonderful Company at a Fair Price"
-   },
    {
     "date": "2026-12-20",
     "number": 10,
