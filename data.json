@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T13:22:09Z",
+ "generatedAt": "2026-12-19T01:35:05Z",
  "it": {
-  "delivered": 45,
+  "delivered": 46,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -499,15 +499,26 @@
     "title": "How GPS Works"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A library: an HDD is one librarian who must walk to the right shelf, climb a ladder, and bring the book back — one book at a time. An SSD is like having every page already open in front of you: you just point, and it's there.",
     "category": "Foundations",
-    "concept": "Why solid-state storage is so much faster than a spinning hard disk.",
+    "concept": "An SSD (solid-state drive) stores data as electric charge in billions of tiny cells on memory chips, similar to the storage in a phone, with no moving parts — so any cell can be reached almost instantly. An HDD instead must spin a metal plate and swing a needle-like arm to find data, which is why an SSD boots in seconds and apps open the moment you click. The trade-offs: SSDs cost more per gigabyte and their cells slowly wear out after many writes, so big backup drives are still HDDs while almost every laptop now uses an SSD for speed.",
     "date": "2026-12-19",
     "number": 46,
+    "status": "delivered",
+    "takeaway": "An HDD waits for spinning plates and a moving arm, while an SSD reads data from memory chips with no moving parts — so everything feels instant.",
+    "tieIn": null,
+    "title": "What Is an SSD and Why Is It So Fast?"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Foundations",
+    "concept": "How a screen senses exactly where your finger touches it.",
+    "date": "2026-12-20",
+    "number": 47,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "What Is an SSD and Why Is It So Fast?"
+    "title": "How Touchscreens Work"
    }
   ]
  },
