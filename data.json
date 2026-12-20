@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-19T13:22:32Z",
+ "generatedAt": "2026-12-20T01:35:09Z",
  "it": {
-  "delivered": 46,
+  "delivered": 47,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -510,15 +510,26 @@
     "title": "What Is an SSD and Why Is It So Fast?"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A pond covered with a fine net of sensors: drop a fingertip on the surface and the ripples tell you precisely where it landed — no need to push hard.",
     "category": "Foundations",
-    "concept": "How a screen senses exactly where your finger touches it.",
+    "concept": "Modern touchscreens are capacitive, which means they sense electricity, not pressure. Under the glass sits an invisible grid of tiny electrodes, each carrying a small electric field, like a net of faint static. Your body conducts electricity, so when your finger comes close it disturbs the field at that spot and a tiny amount of charge flows toward your finger. The phone measures exactly which points in the grid changed and calculates where you touched, many times per second — two fingers disturb two spots, which is how multi-touch works. That is why a normal glove blocks the screen, a sausage can fool it, and water droplets can cause \"ghost touches.\"",
     "date": "2026-12-20",
     "number": 47,
+    "status": "delivered",
+    "takeaway": "A capacitive touchscreen doesn't feel your finger's pressure — it senses the tiny electric disturbance your body makes in a grid under the glass.",
+    "tieIn": null,
+    "title": "How Touchscreens Work"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Networking",
+    "concept": "How Bluetooth lets nearby devices talk to each other wirelessly over short distances.",
+    "date": "2026-12-21",
+    "number": 48,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Touchscreens Work"
+    "title": "How Bluetooth Works"
    }
   ]
  },
