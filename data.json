@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:35:09Z",
+ "generatedAt": "2026-12-20T13:23:04Z",
  "it": {
   "delivered": 47,
   "lessons": [
@@ -842,7 +842,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 9,
+  "delivered": 10,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -935,15 +935,20 @@
     "practice": "Pick one tool or service you use often. Write two lines: \"Wonderful, or just cheap?\" and \"What does it really cost me in time?\" Then decide: keep it, replace it, or wait for a fair price.",
     "quote": "“Far better to buy a wonderful company at a fair price than a fair company at a wonderful price.”",
     "title": "Wonderful Company at a Fair Price"
+   },
+   {
+    "analogy": "Buying a fruit tree. You do not pay for how green the leaves look today; you pay for the apples it will give you, season after season. A tree that gives 100 apples a year for 20 years is worth far more than a pretty tree that gives ten.",
+    "date": "2026-12-20",
+    "example": "This is exactly the question behind your PLTR and AMZN check this week: both are wonderful businesses, but is today's price below a rough estimate of the cash they will produce? AMZN looked closer; PLTR's price already assumed a perfect future. It also works for freebies: your free Kaggle GPU has a price of zero but high intrinsic value — the images, films and skills it produces. A \"free\" offer that eats three evenings has a price of zero and value below zero.",
+    "meaning": "A company's price tag and its real worth are two different things. Intrinsic value is all the cash the business will hand its owners over its whole life, counted in today's money — because cash ten years from now is worth less than cash today. It is never an exact number, only a rough range. You buy when the price sits well below that range.",
+    "number": 10,
+    "practice": "Pick one thing you are thinking of buying — a Steam Winter Sale game is perfect. Write two lines: (1) what it will give you over its whole life (hours of fun, skills, cash), (2) the price at which it would be clearly cheap. Compare that number with the real price tag.",
+    "quote": "“Intrinsic value can be defined simply: It is the discounted value of the cash that can be taken out of a business during its remaining life.”",
+    "title": "Intrinsic Value"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-20",
-    "number": 10,
-    "title": "Intrinsic Value"
-   },
    {
     "date": "2026-12-21",
     "number": 11,
