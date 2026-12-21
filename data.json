@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T01:34:50Z",
+ "generatedAt": "2026-12-21T13:22:09Z",
  "it": {
   "delivered": 48,
   "lessons": [
@@ -853,7 +853,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 10,
+  "delivered": 11,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -956,15 +956,20 @@
     "practice": "Pick one thing you are thinking of buying — a Steam Winter Sale game is perfect. Write two lines: (1) what it will give you over its whole life (hours of fun, skills, cash), (2) the price at which it would be clearly cheap. Compare that number with the real price tag.",
     "quote": "“Intrinsic value can be defined simply: It is the discounted value of the cash that can be taken out of a business during its remaining life.”",
     "title": "Intrinsic Value"
+   },
+   {
+    "analogy": "Two small noodle shops both \"earn\" ¥10,000 a month on paper. Shop A needs almost no repairs, so the owner pockets nearly all of it. Shop B must spend ¥7,000 every month fixing old stoves and pipes. Same profit on paper — very different money in the pocket.",
+    "date": "2026-12-21",
+    "example": "Your free Kaggle GPU is like Shop A: the compute is free, so almost every hour becomes finished work. A paid tool with constant upkeep fees is Shop B. Always ask what is left after the upkeep.",
+    "meaning": "Reported profit is an accounting number. Owner earnings ask a simpler question: after paying to keep the business as strong as it is today — repairing machines, replacing worn equipment — how much real cash is left for the owner? A company can show big profits but leave little cash, if it must spend heavily just to stand still.",
+    "number": 11,
+    "practice": "Pick one thing you own or pay for. In under 5 minutes, write two numbers: what it earns or saves you each month, and what it costs to keep it running. The difference is your owner earnings.",
+    "quote": "Owner earnings are the cash the owner can take out of the business without hurting it. (paraphrased)",
+    "title": "Owner Earnings"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-21",
-    "number": 11,
-    "title": "Owner Earnings"
-   },
    {
     "date": "2026-12-22",
     "number": 12,
