@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-20T13:23:04Z",
+ "generatedAt": "2026-12-21T01:34:50Z",
  "it": {
-  "delivered": 47,
+  "delivered": 48,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -521,15 +521,26 @@
     "title": "How Touchscreens Work"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "Bluetooth whispers instead of shouting — and two paired devices are like two friends at a noisy party who keep moving to a new quiet corner every half-second, following a secret plan, so anyone trying to listen in hears only fragments.",
     "category": "Networking",
-    "concept": "How Bluetooth lets nearby devices talk to each other wirelessly over short distances.",
+    "concept": "Bluetooth connects things that are close to each other — earbuds to a phone, a keyboard to a tablet, a watch to your wrist — using radio waves in the same 2.4 GHz band as Wi-Fi, but at very low power, reaching only about 10 metres. That short range saves battery and keeps devices talking only to each other. To avoid interference in the crowded band, Bluetooth uses frequency hopping: it jumps between 79 different channels up to 1,600 times per second, in a pattern only the two paired devices know. Pairing is how they agree on that plan and trust each other, exchanging secret keys so the connection is encrypted. Bluetooth Low Energy, in watches and trackers, wakes up, sends a tiny burst of data, and sleeps again, sipping so little power that a coin battery can last a year.",
     "date": "2026-12-21",
     "number": 48,
+    "status": "delivered",
+    "takeaway": "Bluetooth is a low-power, short-range radio that hops between channels 1,600 times a second in a secret pattern, so your nearby devices can talk privately without draining their batteries.",
+    "tieIn": null,
+    "title": "How Bluetooth Works — The Whisper Between Your Devices"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Networking",
+    "concept": "How fiber-optic cables carry internet data as pulses of light through thin strands of glass.",
+    "date": "2026-12-22",
+    "number": 49,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Bluetooth Works"
+    "title": "How Fiber-Optic Internet Works"
    }
   ]
  },
