@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T13:22:09Z",
+ "generatedAt": "2026-12-22T01:35:00Z",
  "it": {
-  "delivered": 48,
+  "delivered": 49,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -532,11 +532,22 @@
     "title": "How Bluetooth Works — The Whisper Between Your Devices"
    },
    {
+    "analogy": "A key and a lock: a photo is a flat drawing of a key, but the real key has bumps and grooves in three dimensions — so a printed photo has the wrong shape and usually cannot fool true 3D face unlock. The secure enclave is like a small safe inside the phone where the template is kept and compared.",
+    "category": "Security",
+    "concept": "Secure face unlock does not simply save a photo of you. A system like Apple's Face ID projects thousands of tiny infrared dots — light your eyes cannot see — onto your face, and a special camera reads how those dots bend over your nose, cheeks, and eye sockets, building a 3D map of your face's shape. The phone turns that map into numbers, called a template, and keeps it in a protected part of the chip, often called a secure enclave. The template does not leave your phone and apps never see it; each time you look at the screen, the phone makes a fresh map, compares it inside that safe place, and answers only \"yes\" or \"no.\" It can also check that your eyes are open and looking at the phone. Glasses, a new beard, or a hat usually still work, because it measures the deeper shape and slowly learns small changes — but after a restart, several failed tries, or a long time without unlocking, the phone asks for your passcode, the master key. Cheaper phones that use only the normal front camera are weaker, because they mostly compare flat images.",
+    "date": "2026-12-22",
+    "number": 49,
+    "status": "delivered",
+    "takeaway": "Secure face unlock works by measuring the 3D shape of your face with invisible light and matching it inside a protected chip, so a flat photo cannot fool it.",
+    "tieIn": null,
+    "title": "How Face Unlock Works — Your Face Is the Key"
+   },
+   {
     "analogy": "Coming in tomorrow's lesson.",
     "category": "Networking",
     "concept": "How fiber-optic cables carry internet data as pulses of light through thin strands of glass.",
-    "date": "2026-12-22",
-    "number": 49,
+    "date": "2026-12-23",
+    "number": 50,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
