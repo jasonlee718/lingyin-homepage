@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:34:59Z",
+ "generatedAt": "2026-12-23T13:21:49Z",
  "it": {
   "delivered": 50,
   "lessons": [
@@ -875,7 +875,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 12,
+  "delivered": 13,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -998,15 +998,20 @@
     "practice": "Pick one thing you own, use, or are learning. Ask: \"In five years, will time make this stronger or weaker?\" Write one sentence saying why.",
     "quote": "“Time is the friend of the wonderful company, the enemy of the mediocre.”",
     "title": "Time Is the Friend of the Wonderful Business"
+   },
+   {
+    "analogy": "Imagine you visit a new city. If you know nothing, a tour bus is smart — you see a little of everything and miss nothing big. But if you know one neighborhood well, with its best food and quiet streets, you do not need the bus. You go straight there and enjoy it deeply.",
+    "date": "2026-12-23",
+    "example": "When you looked at PLTR and AMZN this week, you did not yet know either business deeply enough to bet heavily on one. Watching them, and keeping money spread out, is not weakness. It is the honest move while you learn. The same is true with free tools: trying many small freebies is smart while exploring, but your deep time belongs to the few skills you truly build.",
+    "meaning": "Spreading your money across many things protects you when you do not know which one will do well. That is honest and wise for most people. But if you truly understand a business deeply, spreading too thin can hurt you: your best idea gets only a small piece of your money, and weak ideas take the rest. Buffett is not against diversification. He is against pretending. First ask: do I really know, or do I only feel that I know? This connects to Principle #2, Circle of Competence, and to Munger's circle of competence model.",
+    "number": 13,
+    "practice": "Take one money decision and write two short lists: \"I know this well\" and \"I do not know this yet.\" If the second list is longer, spread out or wait. Do not concentrate on a guess.",
+    "quote": "“Diversification is protection against ignorance. It makes very little sense for those who know what they're doing.”",
+    "title": "Diversification Is Protection Against Ignorance"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-23",
-    "number": 13,
-    "title": "Diversification Is Protection Against Ignorance"
-   },
    {
     "date": "2026-12-24",
     "number": 14,
