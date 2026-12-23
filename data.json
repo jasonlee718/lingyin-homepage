@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22T13:23:01Z",
+ "generatedAt": "2026-12-23T01:34:59Z",
  "it": {
-  "delivered": 49,
+  "delivered": 50,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -543,11 +543,22 @@
     "title": "How Face Unlock Works — Your Face Is the Key"
    },
    {
+    "analogy": "Like +1 and −1 making 0: one wave pushes while the other pulls, exactly opposite, so the air becomes still. It is like watching someone's steps and placing your foot exactly against each step, thousands of times per second.",
+    "category": "Media",
+    "concept": "Sound is tiny waves of air pressure pushing and pulling on your eardrum. Small microphones on the outside of the headphones listen to the noise around you — an airplane engine, a train, an air conditioner — and a tiny chip quickly builds the exact opposite wave, called anti-noise, and plays it into your ear together with your music. The noise wave and the anti-noise wave meet and erase each other. This works best on steady, low sounds, which are easy to predict; sudden sounds like a door closing or a person talking change too fast, so some still get through, and the soft ear cushions block what is left the simple way, by covering your ears.",
+    "date": "2026-12-23",
+    "number": 50,
+    "status": "delivered",
+    "takeaway": "Noise-cancelling headphones listen to the noise around you and play its exact opposite wave, so the two sounds cancel each other into silence.",
+    "tieIn": null,
+    "title": "How Noise-Cancelling Headphones Work — Fighting Sound with Sound"
+   },
+   {
     "analogy": "Coming in tomorrow's lesson.",
     "category": "Networking",
     "concept": "How fiber-optic cables carry internet data as pulses of light through thin strands of glass.",
-    "date": "2026-12-23",
-    "number": 50,
+    "date": "2026-12-24",
+    "number": 51,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
