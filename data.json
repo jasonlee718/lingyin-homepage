@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T13:21:49Z",
+ "generatedAt": "2026-12-24T01:35:10Z",
  "it": {
-  "delivered": 50,
+  "delivered": 51,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -554,15 +554,26 @@
     "title": "How Noise-Cancelling Headphones Work — Fighting Sound with Sound"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "Flashing a torch in Morse code — except billions of flashes every second. Inside the cable, the light bounces like a ball down a long hallway without ever leaving it, and the many colors of light are like many lanes on one highway.",
     "category": "Networking",
-    "concept": "How fiber-optic cables carry internet data as pulses of light through thin strands of glass.",
+    "concept": "Fiber-optic cables are hair-thin strands of glass that carry data as pulses of light: a laser blinks on for \"1\" and off for \"0\" billions of times a second, and a sensor at the other end turns the blinking back into data. Total internal reflection keeps the light bouncing inside the glass, even around corners, for many kilometers. Fiber beats copper on speed (light in glass travels about 200,000 km/s), capacity (many colors of light, each its own data stream), and cleanliness (electrical noise does not disturb light).",
     "date": "2026-12-24",
     "number": 51,
+    "status": "delivered",
+    "takeaway": "Fiber-optic internet turns your data into blinking light and bounces it through hair-thin glass threads, which is why it is so fast and can carry so much at once.",
+    "tieIn": "The last few meters inside your home are usually Wi-Fi (Lesson 43), but the long road to your door is light — which is why home broadband got so fast when fiber reached the building.",
+    "title": "How Fiber-Optic Internet Works — Your Internet Travels as Light"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Media",
+    "concept": "How e-ink screens form a page-like image that stays visible without constantly using power.",
+    "date": "2026-12-25",
+    "number": 52,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Fiber-Optic Internet Works"
+    "title": "How E-Ink Screens Work"
    }
   ]
  },
