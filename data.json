@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:34:56Z",
+ "generatedAt": "2026-12-25T13:22:00Z",
  "it": {
   "delivered": 52,
   "lessons": [
@@ -897,7 +897,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 14,
+  "delivered": 15,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -1040,15 +1040,20 @@
     "practice": "Pick one thing you are \"holding\" — a project, a skill, or a company you watch. Write one sentence: \"I would hold this for five years because…\" Then write what fact would make you let it go. Two sentences, under five minutes.",
     "quote": "\"When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.\"",
     "title": "Our Favorite Holding Period Is Forever"
+   },
+   {
+    "analogy": "Think of a baseball batter in Buffett's favorite picture. In investing, there are no called strikes. You can let a hundred pitches pass. Nobody throws you out for waiting. But you must still be standing there, bat ready, when your fat pitch finally comes. Cash is how you stay in the game until that moment.",
+    "date": "2026-12-25",
+    "example": "This is why PLTR stayed on your watchlist last week instead of becoming a buy. A wonderful company, but no margin of safety — so the right move was to keep your powder dry and wait. The same patience works with your Kaggle hours and freebie hunting: not claiming everything leaves time and quota ready for the one offer that is truly worth it. This connects to Munger's sit-on-your-hands patience, and to Principle #8: you can only be greedy when others are fearful if you kept the cash to do it with.",
+    "meaning": "Cash looks lazy in calm times. It earns little, and people ask why you are not \"doing something\" with it. Buffett sees it differently: cash is an option — the right to act later, when a truly good chance appears. You do not need to predict a crisis. You only need to still have money, and courage, when one comes and others are forced to sell.",
+    "number": 15,
+    "practice": "Write down one thing you are waiting for — a stock price, a sale, a free offer — and the exact condition that would make you act. Then write one thing you will not buy or claim today, just because it is in front of you.",
+    "quote": "“Cash combined with courage in a time of crisis is priceless.”",
+    "title": "Cash as an Option"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-25",
-    "number": 15,
-    "title": "Cash as an Option"
-   },
    {
     "date": "2026-12-26",
     "number": 16,
