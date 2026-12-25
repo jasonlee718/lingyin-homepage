@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T13:22:44Z",
+ "generatedAt": "2026-12-25T01:34:56Z",
  "it": {
-  "delivered": 51,
+  "delivered": 52,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -565,11 +565,22 @@
     "title": "How Fiber-Optic Internet Works — Your Internet Travels as Light"
    },
    {
+    "analogy": "A dam holding back water: a full battery is water held up high, electrons flowing through your phone are the water flowing downhill, charging pushes the water back up the hill, and an old battery is a dam wall grown rough and cracked — the hill is still there, but it can hold less water.",
+    "category": "Foundations",
+    "concept": "A battery is a small chemical machine that stores energy quietly, then releases it as electricity. Inside are two sides — the anode (negative) and the cathode (positive) — with a liquid or gel called the electrolyte between them. Electrons cannot jump straight across; the only path is through the wire and your phone's circuits, and as they flow that way they power the screen, the chip, and everything else, while ions move slowly through the electrolyte inside to keep everything balanced. Charging pushes the electrons and ions back to their starting places, which is why a charging phone gets warm — some energy escapes as heat. Over hundreds of charges the inside slowly wears out, so an old phone holds less charge than a new one.",
+    "date": "2026-12-25",
+    "number": 52,
+    "status": "delivered",
+    "takeaway": "A battery stores energy in chemistry and releases it by letting electrons flow downhill through your device — and charging pushes them back up.",
+    "tieIn": null,
+    "title": "How Batteries Work — A Tiny Chemical Waterfall in Your Pocket"
+   },
+   {
     "analogy": "Coming in tomorrow's lesson.",
     "category": "Media",
     "concept": "How e-ink screens form a page-like image that stays visible without constantly using power.",
-    "date": "2026-12-25",
-    "number": 52,
+    "date": "2026-12-26",
+    "number": 53,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
