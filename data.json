@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-25T13:22:00Z",
+ "generatedAt": "2026-12-26T01:35:00Z",
  "it": {
-  "delivered": 52,
+  "delivered": 53,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -576,15 +576,26 @@
     "title": "How Batteries Work — A Tiny Chemical Waterfall in Your Pocket"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A crowd of people wearing black and white hats — a signal tells either the black hats or the white hats to stand in front.",
     "category": "Media",
-    "concept": "How e-ink screens form a page-like image that stays visible without constantly using power.",
+    "concept": "An e-ink screen, like a Kindle's, is millions of tiny capsules, smaller than a hair, each holding black and white particles floating in clear oil. The black particles have a negative electric charge and the white ones a positive charge, so when the device sends electricity to a spot it pulls one colour to the top: white on top looks like blank paper, black on top looks like ink. Once the particles move, they stay there with no electricity needed to hold them, so e-ink only uses power when the page changes — which is why a Kindle battery lasts weeks and the last page stays visible even when the battery is dead. The trade-off is speed: moving physical particles is slow, refreshes can leave a faint ghost of the old page, and the screen reflects room light like paper instead of shining its own.",
     "date": "2026-12-26",
     "number": 53,
+    "status": "delivered",
+    "takeaway": "E-ink is millions of tiny black-and-white particles moved by electricity, so it only spends power when the page changes — just like ink on paper.",
+    "tieIn": null,
+    "title": "How E-Ink Screens Work — The Screen That Acts Like Paper"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Networking",
+    "concept": "How 5G mobile networks move data faster and with less delay than earlier generations.",
+    "date": "2026-12-27",
+    "number": 54,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How E-Ink Screens Work"
+    "title": "How 5G Works"
    }
   ]
  },
