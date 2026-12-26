@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:35:00Z",
+ "generatedAt": "2026-12-26T13:22:06Z",
  "it": {
   "delivered": 53,
   "lessons": [
@@ -908,7 +908,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 15,
+  "delivered": 16,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -1061,15 +1061,20 @@
     "practice": "Write down one thing you are waiting for — a stock price, a sale, a free offer — and the exact condition that would make you act. Then write one thing you will not buy or claim today, just because it is in front of you.",
     "quote": "“Cash combined with courage in a time of crisis is priceless.”",
     "title": "Cash as an Option"
+   },
+   {
+    "analogy": "Knowledge is like a snowball — Principle #7, and Munger's compounding model. One page is one snowflake; it melts alone. But page after page, day after day, the ball grows, and new facts stick to old facts. Soon you see connections other people miss, because your ball is bigger.",
+    "date": "2026-12-26",
+    "example": "Lee is already living a small version of this — one IT lesson in the morning, one article in the afternoon, one Buffett principle at night, plus English practice in every message. None of these is 500 pages, but they stack. Words like \"intrinsic value\" were new a month ago; now they are tools he can use. That is compound interest, paid in understanding.",
+    "meaning": "Buffett does not mean you must read 500 pages tonight. He means reading is his real job. Most of his day is quiet: reading reports, newspapers, and books, and thinking. The number is big to show the habit is serious, not a hobby for free time. The secret is not speed. It is never stopping, and reading things that make your circle of competence a little wider each week.",
+    "number": 16,
+    "practice": "Read one page of something real — a company report, a good article, anything — slowly, and write down one sentence you learned, in English. One page, one sentence. The snowball grows.",
+    "quote": "“Read 500 pages like this every day. That's how knowledge works. It builds up, like compound interest.”",
+    "title": "Read 500 Pages a Day"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-26",
-    "number": 16,
-    "title": "Read 500 Pages a Day"
-   },
    {
     "date": "2026-12-27",
     "number": 17,
