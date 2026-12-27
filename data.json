@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T13:22:06Z",
+ "generatedAt": "2026-12-27T01:35:10Z",
  "it": {
-  "delivered": 53,
+  "delivered": 54,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -587,15 +587,26 @@
     "title": "How E-Ink Screens Work — The Screen That Acts Like Paper"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "4G is a good highway, and 5G is a much wider highway with many more lanes — more cars can drive side by side, so a big video file arrives much faster.",
     "category": "Networking",
-    "concept": "How 5G mobile networks move data faster and with less delay than earlier generations.",
+    "concept": "5G is a newer generation of phone-to-tower radio conversation that uses more radio space (bandwidth), so more data can travel at once. It also lowers latency — the waiting time before a tap gets an answer — and can serve many more devices in one place, though distance, crowds, and plan limits can still make it feel like 4G.",
     "date": "2026-12-27",
     "number": 54,
+    "status": "delivered",
+    "takeaway": "5G is a wider, smarter highway for radio waves — more room for data, less waiting, and space for far more devices at once.",
+    "tieIn": null,
+    "title": "How 5G Works — A Much Wider Highway for Your Phone"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Media",
+    "concept": "How OLED screens make each pixel produce its own light, giving true blacks and vivid color.",
+    "date": "2026-12-28",
+    "number": 55,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How 5G Works"
+    "title": "How OLED Screens Work"
    }
   ]
  },
