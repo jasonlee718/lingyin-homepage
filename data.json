@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:35:10Z",
+ "generatedAt": "2026-12-27T13:22:30Z",
  "it": {
   "delivered": 54,
   "lessons": [
@@ -919,7 +919,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 16,
+  "delivered": 17,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -1082,15 +1082,20 @@
     "practice": "Read one page of something real — a company report, a good article, anything — slowly, and write down one sentence you learned, in English. One page, one sentence. The snowball grows.",
     "quote": "“Read 500 pages like this every day. That's how knowledge works. It builds up, like compound interest.”",
     "title": "Read 500 Pages a Day"
+   },
+   {
+    "analogy": "Reputation is like a porcelain vase. A skilled hand shapes it slowly, day after day, until it becomes beautiful and valuable. But one careless knock can crack it in a second. You can repair a crack, yet people will always see the line. It is far easier to hold the vase carefully than to fix it later.",
+    "date": "2026-12-27",
+    "example": "On your X account, every post teaches people what your name stands for. When you removed a film that did not meet your standard, and dropped a weaker image instead of posting it just to keep the schedule, you protected that name. A few strong posts build more trust than many weak ones. The same rule protects your money and accounts: never risk a good name for a small, quick gain.",
+    "meaning": "Your reputation is what people believe about you when you are not in the room. Trust grows slowly, through many honest, careful actions. But one dishonest shortcut, one angry message, or one careless promise can erase years of good work, because people remember a warning sign for a long time. So before you act, ask not only “Will this make money?” but also “What will this do to my name?”",
+    "number": 17,
+    "practice": "Before your next post, message, or purchase, wait one full minute and ask: “If everyone saw this tomorrow, would it help or hurt my name?” If it would hurt, do not do it. Then write one sentence: “I want people to trust me for ______.”",
+    "quote": "“It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.”",
+    "title": "It Takes 20 Years to Build a Reputation"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-27",
-    "number": 17,
-    "title": "It Takes 20 Years to Build a Reputation"
-   },
    {
     "date": "2026-12-28",
     "number": 18,
