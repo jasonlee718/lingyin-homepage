@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:35:07Z",
+ "generatedAt": "2026-12-28T13:23:54Z",
  "it": {
   "delivered": 55,
   "lessons": [
@@ -930,7 +930,7 @@
  },
  "buffett": {
   "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 17,
+  "delivered": 18,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -1103,15 +1103,20 @@
     "practice": "Before your next post, message, or purchase, wait one full minute and ask: “If everyone saw this tomorrow, would it help or hurt my name?” If it would hurt, do not do it. Then write one sentence: “I want people to trust me for ______.”",
     "quote": "“It takes 20 years to build a reputation and five minutes to ruin it. If you think about that, you'll do things differently.”",
     "title": "It Takes 20 Years to Build a Reputation"
+   },
+   {
+    "analogy": "Imagine you get only one car for your whole life. You would take very good care of it. Your mind and body are that car — you only get one of each.",
+    "date": "2026-12-28",
+    "example": "Your free Kaggle GPU hours reset every week and freebies expire, but your English, your image-making skill, and what you learn from these daily lessons stay with you. This connects to Munger's idea of going to bed a little smarter than you woke up.",
+    "meaning": "Stocks can fall, cash loses value, and free offers expire — but a skill in your head stays yours. Nobody can tax it, delete it, or take it away, and it can earn for you for your whole life.",
+    "number": 18,
+    "practice": "In under 5 minutes, write down three skills you have improved this month, then say one English sentence out loud about something you learned today — no translator.",
+    "quote": "“The best investment you can make is in yourself. The more you learn, the more you'll earn.”",
+    "title": "The Best Investment Is in Yourself"
    }
   ],
   "total": 20,
   "upcoming": [
-   {
-    "date": "2026-12-28",
-    "number": 18,
-    "title": "The Best Investment Is in Yourself"
-   },
    {
     "date": "2026-12-29",
     "number": 19,
