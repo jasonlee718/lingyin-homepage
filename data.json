@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-27T13:22:30Z",
+ "generatedAt": "2026-12-28T01:35:07Z",
  "it": {
-  "delivered": 54,
+  "delivered": 55,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -598,15 +598,26 @@
     "title": "How 5G Works — A Much Wider Highway for Your Phone"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "An LCD is a window with a bright light behind it and tiny curtains in front; an OLED is millions of tiny lamps, each one making its own light — and able to switch completely off.",
     "category": "Media",
-    "concept": "How OLED screens make each pixel produce its own light, giving true blacks and vivid color.",
+    "concept": "An LCD screen has a backlight that is always on, shining through pixels that open and close like tiny curtains — so even \"black\" leaks a little light and looks dark grey. OLED (Organic Light-Emitting Diode) needs no backlight: every single pixel makes its own light, and each of the millions of pixels can turn on, turn off, or glow at any brightness by itself. That gives true black (the pixel simply switches off), battery saving in dark mode (black pixels use almost no power), and a thin, bendable screen, which is why foldable phones use OLED. The weakness is burn-in: if the same bright image sits still for a very long time, those pixels can wear out faster and leave a faint ghost; modern phones fight this by shifting things by a pixel or two.",
     "date": "2026-12-28",
     "number": 55,
+    "status": "delivered",
+    "takeaway": "An OLED screen is millions of tiny lamps that each make their own light, so black means truly off — deeper blacks, better battery with dark mode, but a small risk of burn-in.",
+    "tieIn": null,
+    "title": "How OLED Screens Work — Every Pixel Is Its Own Tiny Lamp"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Foundations",
+    "concept": "How wireless charging sends power to a phone without a cable plugged into it.",
+    "date": "2026-12-29",
+    "number": 56,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How OLED Screens Work"
+    "title": "How Wireless Charging Works"
    }
   ]
  },
