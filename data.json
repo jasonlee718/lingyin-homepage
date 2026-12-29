@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T13:23:54Z",
+ "generatedAt": "2026-12-29T01:34:54Z",
  "it": {
-  "delivered": 55,
+  "delivered": 56,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -609,15 +609,26 @@
     "title": "How OLED Screens Work — Every Pixel Is Its Own Tiny Lamp"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "The pad's magnetic field is an invisible bridge reaching up to the phone — and induction is a little like two tuning forks: strike one, and the other starts to sing by itself, even though nothing touched it. A cable is a direct road for electricity; wireless charging is throwing energy across a small gap.",
     "category": "Foundations",
-    "concept": "How wireless charging sends power to a phone without a cable plugged into it.",
+    "concept": "Wireless charging uses two coils — a wire wrapped in circles, like a small spring — one inside the charging pad and one inside the back of your phone. Electricity flowing through the pad's coil creates an invisible magnetic field, and when the phone's coil sits in that field, it pushes electricity to flow in the phone's coil too; this trick is called induction. Position matters: if the coils do not line up, the field is weak and charging slows or stops, which is why newer chargers use magnets to snap the phone into exactly the right place — the magnets do not charge the phone, they just align the coils. Some energy also escapes as heat instead of entering the battery, so the phone feels warm and wireless charging is usually slower than a cable.",
     "date": "2026-12-29",
     "number": 56,
+    "status": "delivered",
+    "takeaway": "Wireless charging uses two coils and an invisible magnetic field to pass electricity across a tiny gap — no cable needed, but perfect alignment and a little heat are the price.",
+    "tieIn": null,
+    "title": "How Wireless Charging Works — Electricity That Jumps Through Air"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Web",
+    "concept": "How app stores check, list, and deliver apps to your phone.",
+    "date": "2026-12-30",
+    "number": 57,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Wireless Charging Works"
+    "title": "How App Stores Work"
    }
   ]
  },
