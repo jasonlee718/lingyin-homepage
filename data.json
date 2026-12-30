@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T13:23:49Z",
+ "generatedAt": "2026-12-30T01:34:58Z",
  "it": {
-  "delivered": 56,
+  "delivered": 57,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -620,15 +620,26 @@
     "title": "How Wireless Charging Works — Electricity That Jumps Through Air"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A big, well-run shopping mall: developers are shop owners, you are the customer, and the mall checks every shop before it opens, handles the money, and can close a bad shop quickly — like a food-safety check before a restaurant opens.",
     "category": "Web",
-    "concept": "How app stores check, list, and deliver apps to your phone.",
+    "concept": "Before an app appears, the developer sends it to the store for review — a check of its code, privacy promises, and content for malware, secret data collection, or rule-breaking. When you tap Install, your phone downloads the app and checks its signature, a digital stamp proving it really came from that developer and was not changed on the way; updates work the same way. The store also handles payments, taking a cut of often around 15–30%, and can remove a dangerous app for everyone at once.",
     "date": "2026-12-30",
     "number": 57,
+    "status": "delivered",
+    "takeaway": "An app store is a trusted gatekeeper that checks apps before they reach you, proves they are genuine with a digital signature, and can remove bad ones for everyone at once.",
+    "tieIn": null,
+    "title": "How App Stores Work — The Trusted Shopping Mall in Your Phone"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Security",
+    "concept": "How a second check beyond your password proves it is really you signing in.",
+    "date": "2026-12-31",
+    "number": 58,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How App Stores Work"
+    "title": "How Two-Factor Authentication Works"
    }
   ]
  },
