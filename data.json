@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:34:58Z",
+ "generatedAt": "2026-12-30T13:23:08Z",
  "it": {
   "delivered": 57,
   "lessons": [
@@ -951,8 +951,8 @@
   ]
  },
  "buffett": {
-  "checklistNote": "The Munger series ended with a personal latticework. This one will end the same way — with a checklist built from all 19 principles before it. To be built on Review Day (Dec 30, 2026). Meanwhile, each day's practice is one brick: #1 what is this really worth to me, and why? #2 is this inside my circle, or outside, for now? #3 is the value I get clearly bigger than the price I pay? #4 if this goes wrong, what is the worst I lose — and can I survive being wrong? #5 is this worth one of my 20 punches? #6 am I deciding calmly, or am I being rushed by pressure?",
-  "delivered": 19,
+  "checklistNote": "Lee's Buffett Checklist — all 19 principles in four groups. Run these four questions before any big money decision; it takes under five minutes.\n\nFour questions before you decide. Not 19 separate tricks — one checklist. Like a pilot before takeoff, read it every time, even after 10,000 flights.\n\n1. Know yourself: Circle of Competence (#2); Temperament over Intellect (#6); The 20-Punch Card (#5). Ask: Do I understand this? Am I calm, or am I chasing? Is this worth one of my few big punches?\n\n2. Know the value: Price vs Value (#3); Intrinsic Value (#10); Owner Earnings (#11); Wonderful Company at a Fair Price (#9). Ask: What is it really worth, what cash does the owner pocket, and is the price fair or better?\n\n3. Protect yourself: Rule No. 1: Never Lose Money (#4); Mr. Market (#1); Be Fearful When Others Are Greedy (#8); Cash as an Option (#15); Diversification Is Protection Against Ignorance (#13). Ask: What can I lose? Is the crowd pushing me? Can I simply wait with cash?\n\n4. Let time work: The Snowball (#7); Time Is the Friend of the Wonderful Business (#12); Favorite Holding Period Is Forever (#14); Own It If the Market Closed for 10 Years (#19); Read 500 Pages a Day (#16); 20 Years to Build a Reputation (#17); Best Investment Is in Yourself (#18). Ask: Will time help this grow, and am I also investing in myself?\n\nPractice: Pick one decision this week and run the four questions above in under 5 minutes.",
+  "delivered": 20,
   "featuredQuote": "“Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.” — Warren Buffett · Principle #4, Day 4",
   "intro": "Lee's next 20 evenings — one Warren Buffett principle a day, in plain English. Every card is a one-minute re-read: Buffett's line, the meaning, an everyday picture, where it showed up in real life, and the day's practice.",
   "principles": [
@@ -1137,23 +1137,27 @@
     "title": "The Best Investment Is in Yourself"
    },
    {
-    "number": 19,
-    "title": "Only Buy What You'd Own if the Market Closed for 10 Years",
-    "quote": "\"If you aren't willing to own a stock for 10 years, don't even think about owning it for 10 minutes.\"",
-    "date": "2026-12-29",
-    "meaning": "A share is not a ticket to trade. It is a small piece of a real business. Buffett asks you to imagine the market closes tomorrow and you cannot sell for 10 years. No daily price. No quick exit. Would you still be happy to own it? If yes, you probably understand the business and trust its future. If no, you were only hoping someone else would pay more soon — and that is speculation, not investing.",
     "analogy": "Imagine buying a small noodle shop near your home, with no buyer allowed for 10 years. You would not ask what price someone offered yesterday. You would taste the noodles, count the regular customers, check the rent and costs, and ask: will people still come in ten years? A stock deserves the same questions.",
+    "date": "2026-12-29",
     "example": "This is the right test for your recent PLTR and AMZN watch. Both beat QQQ that week, but the 10-year question is different: if you could not sell, would the business itself — its customers, its moat, its cash — make you glad you owned it? That is Munger's \"Sit on Your Ass Investing\" in Buffett's words: buy well, then sit still.",
-    "practice": "Pick one company you follow. In under five minutes, write three short lines: what it sells, why customers will still need it in 10 years, and one thing that could break it. If you cannot write them, it is not ready to own."
+    "meaning": "A share is not a ticket to trade. It is a small piece of a real business. Buffett asks you to imagine the market closes tomorrow and you cannot sell for 10 years. No daily price. No quick exit. Would you still be happy to own it? If yes, you probably understand the business and trust its future. If no, you were only hoping someone else would pay more soon — and that is speculation, not investing.",
+    "number": 19,
+    "practice": "Pick one company you follow. In under five minutes, write three short lines: what it sells, why customers will still need it in 10 years, and one thing that could break it. If you cannot write them, it is not ready to own.",
+    "quote": "\"If you aren't willing to own a stock for 10 years, don't even think about owning it for 10 minutes.\"",
+    "title": "Only Buy What You'd Own if the Market Closed for 10 Years"
+   },
+   {
+    "analogy": "A pilot does not trust memory before takeoff — he reads the checklist every time, even after 10,000 flights. Experience does not replace the list; it is exactly why he respects it. One skipped item can undo a thousand good flights.",
+    "date": "2026-12-30",
+    "example": "Your PLTR/AMZN watch showed the checklist in action: wonderful companies, but price matters — PLTR had no margin of safety, so waiting was the decision. And your daily English, IT, and ZPD lessons are the snowball compounding quietly underneath it all.",
+    "meaning": "The 19 principles are not 19 separate tricks; they are one checklist to run before any big money decision. Know yourself, know the value, protect yourself, and let time work — in that order, every time. Patience is not doing nothing; it is refusing to act until the checklist says yes.",
+    "number": 20,
+    "practice": "Pick one decision this week and run the four questions in the Review-Day Checklist below — Know yourself, Know the value, Protect yourself, Let time work — in under 5 minutes.",
+    "quote": "“The stock market is a device for transferring money from the impatient to the patient.”",
+    "title": "Review Day — Lee's Buffett Checklist"
    }
   ],
   "total": 20,
-  "upcoming": [
-   {
-    "date": "2026-12-30",
-    "number": 20,
-    "title": "Review Day: Lee's Buffett Checklist"
-   }
-  ]
+  "upcoming": []
  }
 }
