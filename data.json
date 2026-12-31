@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T13:23:08Z",
+ "generatedAt": "2026-12-31T01:34:56Z",
  "it": {
-  "delivered": 57,
+  "delivered": 58,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -631,15 +631,26 @@
     "title": "How App Stores Work — The Trusted Shopping Mall in Your Phone"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "Your account is a house and your password is the front-door key — keys can be copied, guessed, or stolen. 2FA adds a second lock of a different kind; the shared secret behind the 6-digit code is like two friends sharing a secret handshake.",
     "category": "Security",
-    "concept": "How a second check beyond your password proves it is really you signing in.",
+    "concept": "Two-factor authentication (2FA) adds a second lock of a different kind: the first factor is something you know (your password), the second is something you have (usually your phone) or something you are (your fingerprint or face). The common 6-digit code works because the website and your authenticator app share a secret number and both mix it with the current time, so the code changes every 30 seconds and nothing is sent over the internet — it even works in airplane mode. Text-message codes are weaker, because a thief can sometimes trick the phone company into moving your number to their SIM card, and a real company will never ask you to read your code to them.",
     "date": "2026-12-31",
     "number": 58,
+    "status": "delivered",
+    "takeaway": "Two-factor authentication means a stolen password alone is not enough, because the thief also needs your phone, your fingerprint, or your face.",
+    "tieIn": null,
+    "title": "How Two-Factor Authentication Works — Two Locks Are Better Than One"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Networking",
+    "concept": "How an email leaves your device, crosses the internet, and lands in someone else's inbox.",
+    "date": "2027-01-01",
+    "number": 59,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Two-Factor Authentication Works"
+    "title": "How Email Actually Travels"
    }
   ]
  },
