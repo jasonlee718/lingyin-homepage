@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T13:22:30Z",
+ "generatedAt": "2027-01-01T01:35:09Z",
  "it": {
-  "delivered": 58,
+  "delivered": 59,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -642,15 +642,26 @@
     "title": "How Two-Factor Authentication Works — Two Locks Are Better Than One"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A post office inside the internet: your mail server is your local post office, the MX record is the receiving post office's address in a public phone book, and the mailbox on the server is where the letter waits to be collected.",
     "category": "Networking",
-    "concept": "How an email leaves your device, crosses the internet, and lands in someone else's inbox.",
+    "concept": "When you tap Send, your email goes first to your own mail server using SMTP. That server asks DNS for the MX record — which server accepts mail for the domain after the @ — then passes the letter to the receiving server with SMTP, using store-and-forward (hold it safely and retry later) if that server is busy or down. The letter then waits in the recipient's mailbox on their server, and their mail app syncs a copy down using IMAP, so the same email can be read on phone, tablet, and computer.",
     "date": "2027-01-01",
     "number": 59,
+    "status": "delivered",
+    "takeaway": "Email travels from post office to post office — your server finds the right mailbox through DNS, delivers with SMTP, and your app simply syncs a copy when you open it.",
+    "tieIn": "Gmail was the lesson's example of one big post office serving millions of people, and the MX lookup calls back to Lesson 2 on DNS.",
+    "title": "How Email Actually Travels — The Post Office Inside the Internet"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Web",
+    "concept": "How websites use small pieces of data stored in your browser to remember you between visits.",
+    "date": "2027-01-02",
+    "number": 60,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Email Actually Travels"
+    "title": "How Cookies Work"
    }
   ]
  },
