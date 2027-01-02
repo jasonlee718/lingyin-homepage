@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T13:22:38Z",
+ "generatedAt": "2027-01-02T01:34:59Z",
  "it": {
-  "delivered": 59,
+  "delivered": 60,
   "lessons": [
    {
     "analogy": "A home address for a device. Just as a letter needs a street address to arrive, data needs an IP address to reach the right machine.",
@@ -653,15 +653,26 @@
     "title": "How Email Actually Travels — The Post Office Inside the Internet"
    },
    {
-    "analogy": "Coming in tomorrow's lesson.",
+    "analogy": "A coat check at a restaurant: you hand over your coat and get a small numbered ticket; show the ticket later and they know which coat is yours. A cookie is that ticket — your browser quietly shows it on every page, so the website knows \"Lee is back\" without asking for your password again. Deleting cookies is throwing away all your coat-check tickets.",
     "category": "Web",
-    "concept": "How websites use small pieces of data stored in your browser to remember you between visits.",
+    "concept": "Websites forget you between pages by design, so a cookie — a tiny piece of text a website asks your browser to save — lets them remember you. First-party cookies from the site you are visiting keep you logged in and remember choices like language, cart, and dark mode; third-party cookies from other companies, usually advertisers, can follow you from site to site, which is why \"Accept cookies?\" banners exist and browsers increasingly block them. Delete your cookies and sites forget you: you are logged out and your cart may empty.",
     "date": "2027-01-02",
     "number": 60,
+    "status": "delivered",
+    "takeaway": "A cookie is a small ticket your browser keeps, so a forgetful website can remember who you are — helpful when it remembers your login, less welcome when it follows you for ads.",
+    "tieIn": null,
+    "title": "How Cookies Work — The Website's Little Memory Note"
+   },
+   {
+    "analogy": "Coming in tomorrow's lesson.",
+    "category": "Foundations",
+    "concept": "How one small reversible connector can carry power, data, and video for almost every device.",
+    "date": "2027-01-03",
+    "number": 61,
     "status": "coming",
     "takeaway": "Coming tomorrow.",
     "tieIn": null,
-    "title": "How Cookies Work"
+    "title": "How USB-C Works"
    }
   ]
  },
